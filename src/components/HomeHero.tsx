@@ -104,7 +104,7 @@ export function HomeHero({
             </div>
             <Image
               quality={60}
-              src={detail?.image ?? categories[0].image_url}
+              src={detail?.image ?? "/services/celebrations/birthday-decoration-white.webp"}
               alt={detail?.title ?? "Birthday party decorations"}
               width={440}
               height={330}

@@ -9,7 +9,7 @@ export type SearchContent = {
 export const homepageSearch = {
   title: "Birthday Decoration in Bangalore | Zapiboo",
   description:
-    "Explore birthday decoration in Bangalore, balloon decorations, kids’ parties, anniversary surprises, baby showers and romantic experiences. Enquire with Zapiboo.",
+    "Plan birthday decorations in Bangalore with Zapiboo | Balloon decor, kids’ parties, anniversaries and baby showers. Share your date and venue for a tailored quote.",
 };
 export const serviceHeadings = Object.fromEntries(
   familyServices.map((c) => [c.id, { lead: c.name, accent: "in Bangalore." }]),

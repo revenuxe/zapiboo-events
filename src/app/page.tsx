@@ -20,8 +20,8 @@ export default function Page() {
             name: homepageSearch.title,
             primaryImageOfPage: {
               "@type": "ImageObject",
-              contentUrl: absoluteUrl("/services/celebrations/birthday-decoration.webp"),
-              url: absoluteUrl("/services/celebrations/birthday-decoration.webp"),
+              contentUrl: absoluteUrl("/services/celebrations/birthday-decoration-white.webp"),
+              url: absoluteUrl("/services/celebrations/birthday-decoration-white.webp"),
               caption: "Birthday celebration decorations",
             },
           },

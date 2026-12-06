@@ -119,7 +119,7 @@ export function organizationSchema() {
     url: siteUrl,
     description: "Birthday decorations, balloon decor, parties and celebration services in Bengaluru, based in HBR Layout.",
     logo: absoluteUrl("/zapiboo-events-logo.webp"),
-    image: absoluteUrl("/services/celebrations/birthday-decoration.webp"),
+    image: absoluteUrl("/services/celebrations/birthday-decoration-white.webp"),
     telephone: businessContact.telephone,
     email: businessContact.email,
     address: {

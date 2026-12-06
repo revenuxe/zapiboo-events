@@ -11,7 +11,7 @@ export default function OpenGraphImage() {
         width: "100%",
         height: "100%",
         display: "flex",
-        background: "#edf5ff",
+        background: "#ffffff",
         color: "#102e56",
         padding: "65px",
         position: "relative",
