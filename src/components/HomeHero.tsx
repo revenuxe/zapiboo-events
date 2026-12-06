@@ -103,6 +103,7 @@ export function HomeHero({
               <ArrowUpRight size={18} />
             </div>
             <Image
+              quality={60}
               src={detail?.image ?? categories[0].image_url}
               alt={detail?.title ?? "Birthday party decorations"}
               width={440}
@@ -127,8 +128,9 @@ export function HomeHero({
           >
             <span>{detail?.relatedName ?? "KIDS’ PARTIES"}</span>
             <Image
+              quality={60}
               src={detail?.secondaryImage ?? categories[1].image_url}
-              alt="Birthday celebration inspiration"
+              alt={detail?.relatedName ?? "Kids birthday party inspiration"}
               width={200}
               height={170}
             />

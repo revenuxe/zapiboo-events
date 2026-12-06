@@ -1,0 +1,875 @@
+{
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "slug": "balloon-decorations",
+      "name": "Balloon decorations",
+      "kind": "option",
+      "prompt": "Freestanding organic balloon arch in coral, peach, cream and gold. No cake, no table. Polished 3D clay, transparent background."
+    },
+    {
+      "slug": "birthday-decoration-at-home",
+      "name": "Birthday decoration at home",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"Birthday decoration at home\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset birthday-decoration-at-home."
+    },
+    {
+      "slug": "room-decorations",
+      "name": "Room decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"Room decorations\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset room-decorations."
+    },
+    {
+      "slug": "terrace-decorations",
+      "name": "Terrace decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"Terrace decorations\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset terrace-decorations."
+    },
+    {
+      "slug": "first-birthday-decorations",
+      "name": "First birthday decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"First birthday decorations\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset first-birthday-decorations."
+    },
+    {
+      "slug": "surprise-birthday-decorations",
+      "name": "Surprise birthday decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"Surprise birthday decorations\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset surprise-birthday-decorations."
+    },
+    {
+      "slug": "premium-birthday-decorations",
+      "name": "Premium birthday decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"Premium birthday decorations\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset premium-birthday-decorations."
+    },
+    {
+      "slug": "milestone-birthday-decorations",
+      "name": "Milestone birthday decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"Milestone birthday decorations\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset milestone-birthday-decorations."
+    },
+    {
+      "slug": "birthday-decoration-for-husband-wife-and-parents",
+      "name": "Birthday decoration for husband, wife and parents",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE unique polished soft 3D clay illustration specifically depicting \"Birthday decoration for husband, wife and parents\" for an Indian celebration website. Context: Birthday Decorations. Make this subject instantly recognizable and specifically different from a generic balloon arch and birthday cake. Select a clear vignette with service-specific props, architecture or activity; avoid generic repeated birthday cake setups. Rounded forms, warm pastel materials, gentle studio lighting. Centered compact landscape 4:3 composition, entire scene visible, 12 percent transparent margin, no text, no letters, no watermarks. Genuinely transparent background. Asset birthday-decoration-for-husband-wife-and-parents."
+    },
+    {
+      "slug": "garden-birthday-decorations",
+      "name": "Garden birthday decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Garden birthday decorations. Context: Birthday Decorations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: garden-birthday-decorations."
+    },
+    {
+      "slug": "theme-birthday-decorations",
+      "name": "Theme birthday decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Theme birthday decorations. Context: Kids’ Birthday Parties. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: theme-birthday-decorations."
+    },
+    {
+      "slug": "princess-theme",
+      "name": "Princess theme",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Princess theme. Context: Kids’ Birthday Parties. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: princess-theme."
+    },
+    {
+      "slug": "superhero-theme",
+      "name": "Superhero theme",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Superhero theme. Context: Kids’ Birthday Parties. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: superhero-theme."
+    },
+    {
+      "slug": "carnival-theme",
+      "name": "Carnival theme",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Carnival theme. Context: Kids’ Birthday Parties. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: carnival-theme."
+    },
+    {
+      "slug": "complete-birthday-party-packages",
+      "name": "Complete birthday party packages",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Complete birthday party packages. Context: Kids’ Birthday Parties. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: complete-birthday-party-packages."
+    },
+    {
+      "slug": "kids-entertainment",
+      "name": "Kids’ entertainment",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Kids’ entertainment. Context: Kids’ Birthday Parties. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: kids-entertainment."
+    },
+    {
+      "slug": "anniversary-decorations",
+      "name": "Anniversary decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Anniversary decorations. Context: Anniversary Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: anniversary-decorations."
+    },
+    {
+      "slug": "wedding-anniversary-celebrations",
+      "name": "Wedding anniversary celebrations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Wedding anniversary celebrations. Context: Anniversary Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: wedding-anniversary-celebrations."
+    },
+    {
+      "slug": "first-anniversary-decorations",
+      "name": "First anniversary decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of First anniversary decorations. Context: Anniversary Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: first-anniversary-decorations."
+    },
+    {
+      "slug": "25th-anniversary-decorations",
+      "name": "25th anniversary decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of 25th anniversary decorations. Context: Anniversary Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: 25th-anniversary-decorations."
+    },
+    {
+      "slug": "50th-anniversary-decorations",
+      "name": "50th anniversary decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of 50th anniversary decorations. Context: Anniversary Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: 50th-anniversary-decorations."
+    },
+    {
+      "slug": "anniversary-decorations-at-home",
+      "name": "Anniversary decorations at home",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Anniversary decorations at home. Context: Anniversary Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: anniversary-decorations-at-home."
+    },
+    {
+      "slug": "baby-shower-decorations",
+      "name": "Baby shower decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Baby shower decorations. Context: Baby Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: baby-shower-decorations."
+    },
+    {
+      "slug": "baby-welcome-decorations",
+      "name": "Baby welcome decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Baby welcome decorations. Context: Baby Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: baby-welcome-decorations."
+    },
+    {
+      "slug": "naming-ceremony-decorations",
+      "name": "Naming ceremony decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Naming ceremony decorations. Context: Baby Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: naming-ceremony-decorations."
+    },
+    {
+      "slug": "cradle-ceremony-decorations",
+      "name": "Cradle ceremony decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Cradle ceremony decorations. Context: Baby Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: cradle-ceremony-decorations."
+    },
+    {
+      "slug": "half-birthday-decorations",
+      "name": "Half birthday decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Half birthday decorations. Context: Baby Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: half-birthday-decorations."
+    },
+    {
+      "slug": "first-birthday-celebrations",
+      "name": "First birthday celebrations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of First birthday celebrations. Context: Baby Celebrations. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: first-birthday-celebrations."
+    },
+    {
+      "slug": "candlelight-dinners",
+      "name": "Candlelight dinners",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Candlelight dinners. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: candlelight-dinners."
+    },
+    {
+      "slug": "rooftop-dinners",
+      "name": "Rooftop dinners",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Rooftop dinners. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: rooftop-dinners."
+    },
+    {
+      "slug": "private-dining",
+      "name": "Private dining",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Private dining. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: private-dining."
+    },
+    {
+      "slug": "poolside-dinners",
+      "name": "Poolside dinners",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Poolside dinners. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: poolside-dinners."
+    },
+    {
+      "slug": "cabana-dining",
+      "name": "Cabana dining",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Cabana dining. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: cabana-dining."
+    },
+    {
+      "slug": "private-theatre-experiences",
+      "name": "Private theatre experiences",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Private theatre experiences. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: private-theatre-experiences."
+    },
+    {
+      "slug": "marriage-proposals",
+      "name": "Marriage proposals",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Marriage proposals. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: marriage-proposals."
+    },
+    {
+      "slug": "romantic-staycations",
+      "name": "Romantic staycations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Romantic staycations. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: romantic-staycations."
+    },
+    {
+      "slug": "surprise-experiences",
+      "name": "Surprise experiences",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Surprise experiences. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: surprise-experiences."
+    },
+    {
+      "slug": "car-boot-surprises",
+      "name": "Car boot surprises",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. Create ONE service-specific premium 3D clay illustration of Car boot surprises. Context: Romantic Experiences. Show the precise service through a clear, appealing unique vignette and subject-specific props, rather than a generic balloon arch with cake. Different composition and colour balance appropriate to this subject. Soft rounded sculpted forms, warm pastel and rich accent colours, gentle studio lighting. Compact centered landscape 4:3 composition, whole vignette visible, 12% transparent margins. Genuinely transparent background. No text, no letters, no watermarks. Illustration for both small website card and detail-page hero. Filename intent: car-boot-surprises."
+    },
+    {
+      "slug": "housewarming-decorations",
+      "name": "Housewarming decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Housewarming decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "engagement-decorations",
+      "name": "Engagement decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Engagement decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "haldi-decorations",
+      "name": "Haldi decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Haldi decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "mehendi-decorations",
+      "name": "Mehendi decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Mehendi decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "sangeet-decorations",
+      "name": "Sangeet decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Sangeet decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "puja-decorations",
+      "name": "Puja decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Puja decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "wedding-room-decorations",
+      "name": "Wedding room decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Wedding room decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "wedding-stage-decorations",
+      "name": "Wedding stage decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Wedding stage decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "traditional-floral-decorations",
+      "name": "Traditional floral decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Traditional floral decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "office-inauguration",
+      "name": "Office inauguration",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Office inauguration, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "store-opening-decorations",
+      "name": "Store opening decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Store opening decorations, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "corporate-anniversary",
+      "name": "Corporate anniversary",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Corporate anniversary, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "employee-birthday-celebrations",
+      "name": "Employee birthday celebrations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Employee birthday celebrations, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "product-launches",
+      "name": "Product launches",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Product launches, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "corporate-parties",
+      "name": "Corporate parties",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Corporate parties, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "annual-day-celebrations",
+      "name": "Annual day celebrations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Annual day celebrations, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "exhibition-decorations",
+      "name": "Exhibition decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Exhibition decorations, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "corporate-gifting",
+      "name": "Corporate gifting",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Corporate gifting, for a celebration website. Context: Corporate Events. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "festival-decorations",
+      "name": "Festival decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Festival decorations, for a celebration website. Context: Traditional Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "birthday-cakes",
+      "name": "Birthday cakes",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Birthday cakes, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "flower-bouquets",
+      "name": "Flower bouquets",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Flower bouquets, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "personalized-gifts",
+      "name": "Personalized gifts",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Personalized gifts, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "chocolate-bouquets",
+      "name": "Chocolate bouquets",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Chocolate bouquets, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "gift-hampers",
+      "name": "Gift hampers",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Gift hampers, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "anniversary-gifts",
+      "name": "Anniversary gifts",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Anniversary gifts, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "surprise-gift-delivery",
+      "name": "Surprise gift delivery",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Surprise gift delivery, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "magicians",
+      "name": "Magicians",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Magicians, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "tattoo-artists",
+      "name": "Tattoo artists",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Tattoo artists, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "caricature-artists",
+      "name": "Caricature artists",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Caricature artists, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "balloon-artists",
+      "name": "Balloon artists",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Balloon artists, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "party-hosts",
+      "name": "Party hosts",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Party hosts, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "guitarists",
+      "name": "Guitarists",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Guitarists, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "djs",
+      "name": "DJs",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of DJs, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "photographers",
+      "name": "Photographers",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Photographers, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "videographers",
+      "name": "Videographers",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Videographers, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "sound-and-lighting",
+      "name": "Sound and lighting",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Sound and lighting, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "return-gifts",
+      "name": "Return gifts",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Return gifts, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "catering",
+      "name": "Catering",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Catering, for a celebration website. Context: Party Add-ons. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "wedding-mandap-decorations",
+      "name": "Wedding mandap decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Wedding mandap decorations, for a celebration website. Context: Wedding Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "reception-stage-decorations",
+      "name": "Reception stage decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Reception stage decorations, for a celebration website. Context: Wedding Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "floral-wedding-decorations",
+      "name": "Floral wedding decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Floral wedding decorations, for a celebration website. Context: Wedding Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "wedding-entrance-decorations",
+      "name": "Wedding entrance decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Wedding entrance decorations, for a celebration website. Context: Wedding Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "intimate-wedding-setups",
+      "name": "Intimate wedding setups",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Intimate wedding setups, for a celebration website. Context: Wedding Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "wedding-aisle-decorations",
+      "name": "Wedding aisle decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Wedding aisle decorations, for a celebration website. Context: Wedding Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "balloon-arches",
+      "name": "Balloon arches",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Balloon arches, for a celebration website. Context: Balloon Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "balloon-bouquets",
+      "name": "Balloon bouquets",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Balloon bouquets, for a celebration website. Context: Gifts & Surprises. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "balloon-backdrops",
+      "name": "Balloon backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Balloon backdrops, for a celebration website. Context: Balloon Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "living-room-setups",
+      "name": "Living room setups",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Living room setups, for a celebration website. Context: Birthday Decoration at Home. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "compact-backdrops",
+      "name": "Compact backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Compact backdrops, for a celebration website. Context: Birthday Decoration at Home. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "balloon-garlands",
+      "name": "Balloon garlands",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Balloon garlands, for a celebration website. Context: Balloon Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "personalised-birthday-corners",
+      "name": "Personalised birthday corners",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Personalised birthday corners, for a celebration website. Context: Birthday Decoration at Home. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "first-birthday-backdrops",
+      "name": "First birthday backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of First birthday backdrops, for a celebration website. Context: First Birthday Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "milestone-displays",
+      "name": "Milestone displays",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Milestone displays, for a celebration website. Context: First Birthday Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "theme-decorations",
+      "name": "Theme decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Theme decorations, for a celebration website. Context: First Birthday Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "cake-table-styling",
+      "name": "Cake table styling",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Cake table styling, for a celebration website. Context: First Birthday Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "birthday-room-decorations",
+      "name": "Birthday room decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Birthday room decorations, for a celebration website. Context: Room Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "balloon-room-setups",
+      "name": "Balloon room setups",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Balloon room setups, for a celebration website. Context: Room Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "romantic-room-decor",
+      "name": "Romantic room decor",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Romantic room decor, for a celebration website. Context: Room Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "surprise-room-styling",
+      "name": "Surprise room styling",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Surprise room styling, for a celebration website. Context: Room Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "romantic-room-decorations",
+      "name": "Romantic room decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Romantic room decorations, for a celebration website. Context: Anniversary Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "anniversary-backdrops",
+      "name": "Anniversary backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Anniversary backdrops, for a celebration website. Context: Romantic Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "floral-styling",
+      "name": "Floral styling",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Floral styling, for a celebration website. Context: Romantic Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "surprise-setups",
+      "name": "Surprise setups",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Surprise setups, for a celebration website. Context: Romantic Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "proposal-backdrops",
+      "name": "Proposal backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Proposal backdrops, for a celebration website. Context: Marriage Proposal Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "rooftop-proposal-setups",
+      "name": "Rooftop proposal setups",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Rooftop proposal setups, for a celebration website. Context: Marriage Proposal Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "floral-proposal-styling",
+      "name": "Floral proposal styling",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Floral proposal styling, for a celebration website. Context: Marriage Proposal Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "private-proposal-settings",
+      "name": "Private proposal settings",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Private proposal settings, for a celebration website. Context: Marriage Proposal Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "welcome-home-backdrops",
+      "name": "Welcome home backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Welcome home backdrops, for a celebration website. Context: Baby Welcome Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "pastel-balloon-decor",
+      "name": "Pastel balloon decor",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Pastel balloon decor, for a celebration website. Context: Baby Welcome Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "personalised-name-displays",
+      "name": "Personalised name displays",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Personalised name displays, for a celebration website. Context: Baby Welcome Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "entrance-decorations",
+      "name": "Entrance decorations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Entrance decorations, for a celebration website. Context: Baby Welcome Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "naming-ceremony-backdrops",
+      "name": "Naming ceremony backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Naming ceremony backdrops, for a celebration website. Context: Naming Ceremony Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "cradle-styling",
+      "name": "Cradle styling",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Cradle styling, for a celebration website. Context: Naming Ceremony Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "name-displays",
+      "name": "Name displays",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Name displays, for a celebration website. Context: Naming Ceremony Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "jungle-theme",
+      "name": "Jungle theme",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Jungle theme, for a celebration website. Context: Kids’ Birthday Parties. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "unicorn-theme",
+      "name": "Unicorn theme",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Unicorn theme, for a celebration website. Context: Kids’ Birthday Parties. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "space-theme",
+      "name": "Space theme",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Space theme, for a celebration website. Context: Kids’ Birthday Parties. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "dinosaur-theme",
+      "name": "Dinosaur theme",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Dinosaur theme, for a celebration website. Context: Kids’ Birthday Parties. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "engagement-backdrops",
+      "name": "Engagement backdrops",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Engagement backdrops, for a celebration website. Context: Engagement Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "floral-stages",
+      "name": "Floral stages",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Floral stages, for a celebration website. Context: Engagement Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "entrance-decor",
+      "name": "Entrance decor",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Entrance decor, for a celebration website. Context: Engagement Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "ring-ceremony-styling",
+      "name": "Ring ceremony styling",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Ring ceremony styling, for a celebration website. Context: Engagement Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "entrance-balloon-decor",
+      "name": "Entrance balloon decor",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Entrance balloon decor, for a celebration website. Context: Office Inauguration Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "ribbon-cutting-setups",
+      "name": "Ribbon cutting setups",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Ribbon cutting setups, for a celebration website. Context: Office Inauguration Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "floral-decor",
+      "name": "Floral decor",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Floral decor, for a celebration website. Context: Naming Ceremony Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "brand-colour-styling",
+      "name": "Brand colour styling",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Brand colour styling, for a celebration website. Context: Office Inauguration Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "birthday-surprises",
+      "name": "Birthday surprises",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Birthday surprises, for a celebration website. Context: Surprise Planners. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "anniversary-surprises",
+      "name": "Anniversary surprises",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Anniversary surprises, for a celebration website. Context: Anniversary Celebrations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "proposal-surprises",
+      "name": "Proposal surprises",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Proposal surprises, for a celebration website. Context: Surprise Planners. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "gift-delivery-enquiries",
+      "name": "Gift delivery enquiries",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Gift delivery enquiries, for a celebration website. Context: Surprise Planners. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "birthday-events",
+      "name": "Birthday events",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Birthday events, for a celebration website. Context: Event Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "traditional-celebrations",
+      "name": "Traditional celebrations",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Traditional celebrations, for a celebration website. Context: Event Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "corporate-events",
+      "name": "Corporate events",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Corporate events, for a celebration website. Context: Event Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "family-milestones",
+      "name": "Family milestones",
+      "kind": "option",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Family milestones, for a celebration website. Context: Event Decoration. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-balloon-decoration",
+      "name": "Balloon Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Balloon Decoration, for a celebration website. Context: Balloon arches, Balloon garlands, Balloon bouquets, Balloon backdrops. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-birthday-decoration-at-home",
+      "name": "Birthday Decoration at Home",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Birthday Decoration at Home, for a celebration website. Context: Living room setups, Compact backdrops, Balloon garlands, Personalised birthday corners. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-first-birthday-decoration",
+      "name": "First Birthday Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of First Birthday Decoration, for a celebration website. Context: First birthday backdrops, Milestone displays, Theme decorations, Cake table styling. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-room-decoration",
+      "name": "Room Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Room Decoration, for a celebration website. Context: Birthday room decorations, Balloon room setups, Romantic room decor, Surprise room styling. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-romantic-decoration",
+      "name": "Romantic Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Romantic Decoration, for a celebration website. Context: Romantic room decorations, Anniversary backdrops, Floral styling, Surprise setups. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-proposal-decoration",
+      "name": "Marriage Proposal Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Marriage Proposal Decoration, for a celebration website. Context: Proposal backdrops, Rooftop proposal setups, Floral proposal styling, Private proposal settings. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-baby-welcome-decoration",
+      "name": "Baby Welcome Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Baby Welcome Decoration, for a celebration website. Context: Welcome home backdrops, Pastel balloon decor, Personalised name displays, Entrance decorations. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-naming-ceremony-decoration",
+      "name": "Naming Ceremony Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Naming Ceremony Decoration, for a celebration website. Context: Naming ceremony backdrops, Cradle styling, Floral decor, Name displays. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-theme-birthday-decoration",
+      "name": "Theme Birthday Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Theme Birthday Decoration, for a celebration website. Context: Jungle theme, Unicorn theme, Space theme, Dinosaur theme. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-engagement-decoration",
+      "name": "Engagement Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Engagement Decoration, for a celebration website. Context: Engagement backdrops, Floral stages, Entrance decor, Ring ceremony styling. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-office-inauguration-decoration",
+      "name": "Office Inauguration Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Office Inauguration Decoration, for a celebration website. Context: Entrance balloon decor, Ribbon cutting setups, Floral decor, Brand colour styling. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-surprise-planners",
+      "name": "Surprise Planners",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Surprise Planners, for a celebration website. Context: Birthday surprises, Anniversary surprises, Proposal surprises, Gift delivery enquiries. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    },
+    {
+      "slug": "service-event-decoration",
+      "name": "Event Decoration",
+      "kind": "specialty",
+      "prompt": "Use case: stylized-concept. One unique premium 3D clay illustration specifically of Event Decoration, for a celebration website. Context: Birthday events, Traditional celebrations, Corporate events, Family milestones. Precisely represent this service with distinctive props and a clear compact vignette. Do not substitute a generic balloon arch and cake. Soft rounded sculpted forms, warm pastel materials, gentle studio lighting, centered landscape 4:3 composition, whole subject visible with 12% transparent margins. Genuinely transparent background. No text, letters, logos or watermarks."
+    }
+  ]
+}

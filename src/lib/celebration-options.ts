@@ -1,5 +1,4 @@
 import { celebrationPages } from "./celebration-pages";
-import { familyServices } from "./family-service-catalog";
 
 export const optionSlug = (name: string) =>
   name
@@ -241,5 +240,9 @@ export function getCelebrationOption(name: string) {
   return celebrationOptions.find((option) => option.slug === optionSlug(name))!;
 }
 export function optionImage(name: string) {
-  return familyServices[optionStory(name).image].image_url;
+  return `/services/celebrations/options/${optionSlug(name)}.webp`;
+}
+
+export function optionThumbnail(name: string) {
+  return `/services/celebrations/options/${optionSlug(name)}.thumb.webp`;
 }

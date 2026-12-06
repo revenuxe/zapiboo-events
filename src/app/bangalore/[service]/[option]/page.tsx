@@ -4,11 +4,13 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { ArrowUpRight, Check, ChevronDown, CalendarDays, Palette, PartyPopper } from "lucide-react";
 import { HomeHero } from "@/components/HomeHero";
 import { JsonLd } from "@/components/JsonLd";
-import { familyServices, serviceEnquiryHref } from "@/lib/family-service-catalog";
+import { serviceEnquiryHref } from "@/lib/family-service-catalog";
 import {
   celebrationOptions,
   optionPath,
   optionImage,
+  optionThumbnail,
+  getCelebrationOption,
   type CelebrationOption,
 } from "@/lib/celebration-options";
 import { pageMetadata } from "@/lib/metadata";
@@ -65,6 +67,10 @@ export default async function OptionPage({ params, searchParams }: Props) {
     encodeURIComponent(option.name + " enquiry");
   const faqs = questions(option);
   const siblingNames = option.category.types.filter((name) => name !== option.name).slice(0, 3);
+  const relatedTypes: readonly string[] = option.category.types;
+  const relatedOption = getCelebrationOption(
+    relatedTypes[(relatedTypes.indexOf(option.name) + 1) % relatedTypes.length],
+  );
   return (
     <div className="modern-home celebration-detail">
       <JsonLd
@@ -86,10 +92,11 @@ export default async function OptionPage({ params, searchParams }: Props) {
             option.story.intro +
             " Share your date, venue and ideas to start planning your celebration.",
           image: optionImage(option.name),
-          secondaryImage: familyServices[7].image_url,
+          secondaryImage: optionThumbnail(relatedOption.name),
           href,
-          relatedHref: "/bangalore/gifts-surprises",
-          relatedName: "Gifts & Surprises",
+          relatedHref:
+            optionPath(relatedOption) + (area ? "?" + new URLSearchParams({ area }) : ""),
+          relatedName: relatedOption.name,
           label: option.story.label,
         }}
       />
@@ -257,7 +264,7 @@ export default async function OptionPage({ params, searchParams }: Props) {
             const related = celebrationOptions.find((item) => item.name === name)!;
             return (
               <Link key={name} href={optionPath(related)}>
-                <Image src={optionImage(name)} alt="" width={110} height={84} />
+                <Image src={optionThumbnail(name)} alt="" width={110} height={84} />
                 <span>{name}</span>
                 <ArrowUpRight size={20} />
               </Link>

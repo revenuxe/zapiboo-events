@@ -1,7 +1,7 @@
 import { EnquiryLink as Link } from "@/components/EnquiryLink";
 import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
-import { familyServices, serviceEnquiryHref } from "@/lib/family-service-catalog";
+import { serviceEnquiryHref } from "@/lib/family-service-catalog";
 import { HomeHero } from "@/components/HomeHero";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema, serviceSchema } from "@/lib/seo";
@@ -9,6 +9,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { celebrationPages } from "@/lib/celebration-pages";
 import { familyFaqs } from "@/lib/family-service-catalog";
 import { ServiceFaqs } from "@/components/ServiceFaqs";
+import { getCelebrationOption, optionPath, optionThumbnail } from "@/lib/celebration-options";
 import { ServiceOptionCards } from "@/components/ServiceOptionCards";
 import { faqSchema, getAreaBySlug, itemListSchema } from "@/lib/seo";
 
@@ -45,6 +46,7 @@ export default async function ServicePage({ params, searchParams }: Props) {
   const area = getAreaBySlug((await searchParams)?.area ?? "");
   const href = serviceEnquiryHref(category.id, area?.slug);
   const path = `/bangalore/${category.id}`;
+  const relatedOption = getCelebrationOption(category.types[0]);
   return (
     <div className="modern-home celebration-detail">
       <JsonLd
@@ -67,10 +69,12 @@ export default async function ServicePage({ params, searchParams }: Props) {
           title: category.name,
           description: content.intro,
           image: category.image_url,
-          secondaryImage: familyServices[7].image_url,
+          secondaryImage: optionThumbnail(relatedOption.name),
           href,
-          relatedHref: "/bangalore/gifts-surprises",
-          relatedName: "Gifts & Surprises",
+          relatedHref:
+            optionPath(relatedOption) +
+            (area ? "?" + new URLSearchParams({ area: area.slug }) : ""),
+          relatedName: relatedOption.name,
           label: "CELEBRATE YOUR WAY",
         }}
       />

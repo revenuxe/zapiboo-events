@@ -17,3 +17,5 @@ Only existing administrator accounts can access event records or operational API
 Run node scripts/verify-event-operations.mjs --live with the production site running on port 3100 for opt-in end-to-end database verification. It creates temporary test accounts and event enquiries, checks public forms, admin operations and access isolation, then removes the fixtures. Normal browser tests mock successful submissions and do not create customer enquiries.
 
 Prices, package inventory, checkout and booking confirmation are not invented. Confirmed bookings remain handled by the team.
+
+Subservice illustrations use separate WebP files for cards (at most 7 KiB) and detail pages (at most 32 KiB). Artwork paths are resolved in src/lib/celebration-options.ts; specialty-page heroes are configured in src/lib/celebration-pages.ts. See docs/service-illustrations.md and docs/service-image-prompts.json for generation and optimization details. Image tests verify unique artwork, transparency, size limits and rendered delivery.

@@ -104,10 +104,12 @@ test("specialty enquiry keeps the selected celebration in the form", async ({ pa
   await page.goto("/bangalore/balloon-decoration");
   await page.locator(".home-hero-actions .home-button").click();
   await expect(page).toHaveURL(/\/bangalore\/balloon-decoration#enquiry$/);
-  await expect(page.locator("#enquiry-name")).toBeFocused();
-  await expect(page.locator("#enquiry-service")).toHaveValue("balloon-decoration");
-  await expect(page.locator('input[name="subject"]')).toHaveValue(/Balloon Decoration/);
-  await expect(page.locator('textarea[name="message"]')).toHaveAttribute(
+  const form = page.getByRole("form", { name: "Celebration enquiry" });
+  await expect(form).toBeVisible();
+  await expect(form.locator("#enquiry-name")).toBeFocused();
+  await expect(form.locator("#enquiry-service")).toHaveValue("balloon-decoration");
+  await expect(form.locator('input[name="subject"]')).toHaveValue(/Balloon Decoration/);
+  await expect(form.locator('textarea[name="message"]')).toHaveAttribute(
     "placeholder",
     /favourite theme/,
   );

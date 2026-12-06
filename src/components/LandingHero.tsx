@@ -83,6 +83,7 @@ export function LandingHero({
             <div className="landing-art-card">
               <span className="home-eyebrow">A LITTLE CELEBRATION MAGIC</span>
               <Image
+                quality={60}
                 src={image}
                 alt={imageAlt || ""}
                 width={480}

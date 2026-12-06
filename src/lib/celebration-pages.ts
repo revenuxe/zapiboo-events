@@ -109,6 +109,7 @@ export const celebrationPages = [
   ...specialties.map(([id, name, index, types]) => ({
     ...familyServices[index],
     id,
+    image_url: `/services/celebrations/specialties/${id}.webp`,
     name,
     types,
     description:

@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import {
   getCelebrationOption,
-  optionImage,
+  optionThumbnail,
   optionPath,
   optionStory,
 } from "@/lib/celebration-options";
@@ -47,7 +47,7 @@ export function ServiceOptionCards({ types, href }: { types: readonly string[]; 
                 <span className="celebration-editorial-label">{optionStory(type).label}</span>
                 <span className="celebration-editorial-thumbnail">
                   <Image
-                    src={optionImage(type)}
+                    src={optionThumbnail(type)}
                     alt={`${type} inspiration`}
                     width={96}
                     height={72}
