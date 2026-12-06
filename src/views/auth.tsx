@@ -13,8 +13,8 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { GoogleIcon } from "@/components/GoogleIcon";
-import { listingAuthReturn } from "@/lib/listing-auth";
-import logoAsset from "@/assets/zapiboo-brand.webp";
+
+import logoAsset from "@/assets/zapiboo-events.webp";
 const logo = logoAsset.src;
 
 const emailSchema = z.string().trim().email("Enter a valid email").max(255);
@@ -45,7 +45,7 @@ export default function AuthPage({
 
   useEffect(() => {
     if (!getSupabaseConfig()) return;
-    const target = explicitRedirect ? redirectPath : listingAuthReturn() || redirectPath;
+    const target = explicitRedirect ? redirectPath : redirectPath;
     setDestination(target);
     supabase.auth.getSession().then(({ data }) => {
       if (data.session) router.replace(target);
@@ -64,7 +64,7 @@ export default function AuthPage({
     setBusy(false);
     if (error) return toast.error(error.message);
     toast.success("Welcome back!");
-    router.replace(explicitRedirect ? destination : listingAuthReturn() || destination);
+    router.replace(explicitRedirect ? destination : destination);
   };
 
   const signUp = async (e: React.FormEvent) => {
@@ -89,11 +89,11 @@ export default function AuthPage({
     setBusy(false);
     if (error) return toast.error(error.message);
     if (!data.session) {
-      setNotice("Check your email to confirm your account. Open the link in this browser to continue your saved listing.");
+      setNotice("Check your email to confirm your account. Open the link in this browser to continue your celebration enquiry.");
       return;
     }
     toast.success("Account created! You're all set.");
-    router.replace(explicitRedirect ? destination : listingAuthReturn() || destination);
+    router.replace(explicitRedirect ? destination : destination);
   };
 
   const signInWithGoogle = async () => {
@@ -120,12 +120,12 @@ export default function AuthPage({
     <div className="auth-page">
       <aside className="auth-story">
         <span className="auth-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
-        <h1>Good vehicles.<br />Great connections.<br /><em>Your next move.</em></h1>
-        <p>A simpler way to buy and sell pre-owned vehicles in Bangalore. Make it happen with Zapiboo.</p>
+        <h1>Good moments.<br />Great celebrations.<br /><em>Your next memory.</em></h1>
+        <p>Plan decorations, celebrations and thoughtful surprises in Bangalore with Zapiboo.</p>
         <div className="auth-story-points">
-          {["List your vehicle in a few simple steps", "Keep your favourites in one place", "Talk to buyers directly in Chats"].map(text => <span key={text}><Check size={17} />{text}</span>)}
+          {["Explore celebrations for every occasion", "Make your celebration personal", "Send your ideas to our team"].map(text => <span key={text}><Check size={17} />{text}</span>)}
         </div>
-        <img className="auth-vehicle" src="/vehicles/used-cars-light.webp" alt="" />
+        <img className="auth-illustration" src="/services/birthday-events.webp" alt="" />
         <span className="auth-story-caption">A NEW ROAD AHEAD.</span>
       </aside>
       <div className="auth-panel">
@@ -134,19 +134,19 @@ export default function AuthPage({
             <img
               src={logo}
               alt="Zapiboo"
-              width={944}
-              height={272}
+              width={800}
+              height={275}
               className="h-10 w-24 shrink-0 rounded-lg bg-background p-1 object-contain"
             />
             <div className="min-w-0">
               <p className="text-sm font-extrabold leading-tight">Zapiboo</p>
               <p className="truncate text-xs text-navy-foreground/65">
-                Used Vehicle Selling | Bangalore
+                Celebrations | Bangalore
               </p>
             </div>
           </Link>
           <Button asChild variant="ghost" size="sm" className="shrink-0">
-            <Link href={destination.startsWith("/marketplace/sell") ? destination : "/marketplace"}>
+            <Link href={destination.startsWith("/contact") ? destination : "/bangalore"}>
               <ArrowLeft /> Back
             </Link>
           </Button>
@@ -161,14 +161,14 @@ export default function AuthPage({
           >
             <div className="mb-3">
               <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary">
-                {destination.startsWith("/marketplace/sell") ? "YOUR LISTING IS SAVED" : "WELCOME TO ZAPIBOO"}
+                {destination.startsWith("/contact") ? "PLAN YOUR CELEBRATION" : "WELCOME TO ZAPIBOO"}
               </p>
               <h1 className="mt-0.5 whitespace-nowrap text-[22px] font-extrabold leading-tight sm:text-2xl">
                 {tab === "signin" ? "Welcome back" : "Create your account"}
               </h1>
               <p className="mt-0.5 text-xs text-muted-foreground">
                 {tab === "signin"
-                  ? destination.startsWith("/marketplace/sell") ? "Sign in, confirm your contact details, then publish." : "Your account. Your vehicles. Your next chapter."
+                  ? destination.startsWith("/contact") ? "Sign in to your Zapiboo account." : "Your account. Your celebrations. Your next memory."
                   : "Make your next move with Zapiboo."}
               </p>
             </div>
@@ -337,8 +337,8 @@ export default function AuthPage({
               </TabsContent>
             </Tabs>
 
-            {notice && <p className="mp-auth-notice" role="status">{notice}</p>}
-            <div className="auth-privacy"><ShieldCheck size={17} />Your mobile stays private. Connect through Chats.</div>
+            {notice && <p className="auth-notice" role="status">{notice}</p>}
+            <div className="auth-privacy"><ShieldCheck size={17} />Your details stay private. Plan with our celebration team.</div>
             <p className="auth-terms">
               By continuing you agree to our <Link href="/terms">Terms</Link> and <Link href="/privacy">Privacy Policy</Link>.
             </p>

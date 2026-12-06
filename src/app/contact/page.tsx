@@ -2,12 +2,12 @@ import Contact from "@/views/contact";
 import { pageMetadata } from "@/lib/metadata";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema, localBusinessSchema } from "@/lib/seo";
-import { familyServices } from "@/lib/family-service-catalog";
+import { celebrationPages } from "@/lib/celebration-pages";
 import { getAreaBySlug } from "@/lib/seo";
 export const metadata = pageMetadata(
   "/contact",
   "Contact Zapiboo - Talk to Our Team",
-  "Looking to sell your used car, bike, scooter or another vehicle? Contact the Zapiboo team - we usually reply within one business day.",
+  "Planning a birthday, anniversary, baby shower or another celebration? Contact the Zapiboo team - we usually reply within one business day.",
 );
 export default async function Page({
   searchParams,
@@ -16,7 +16,7 @@ export default async function Page({
 }) {
   const { service: id, area: areaSlug, subject } = await searchParams;
   const area = getAreaBySlug(areaSlug ?? "");
-  const service = familyServices.find((item) => item.id === id);
+  const service = celebrationPages.find((item) => item.id === id);
   return (
     <>
       <JsonLd

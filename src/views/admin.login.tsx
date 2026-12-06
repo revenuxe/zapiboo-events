@@ -43,24 +43,26 @@ export default function AdminLogin({ initialMode }: { initialMode: "signin" | "s
 
   const handleSignIn = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (busy) return;
     if (!email.trim() || !password) return toast.error("Enter your email and password.");
     setBusy(true);
-    const { error } = await supabase.auth.signInWithPassword({
-      email: email.trim(),
-      password,
-    });
-    if (error) {
+    try {
+      const { error } = await supabase.auth.signInWithPassword({ email: email.trim(), password });
+      if (error) {
+        toast.error("Invalid email or password.");
+        return;
+      }
+      if (!(await isCurrentUserAdmin())) {
+        await supabase.auth.signOut();
+        toast.error("This account doesn't have admin access.");
+        return;
+      }
+      window.location.assign("/admin/dashboard");
+    } catch {
+      toast.error("Could not connect. Please try signing in again.");
+    } finally {
       setBusy(false);
-      return toast.error("Invalid email or password.");
     }
-    const admin = await isCurrentUserAdmin();
-    setBusy(false);
-    if (!admin) {
-      await supabase.auth.signOut();
-      return toast.error("This account doesn't have admin access.");
-    }
-    toast.success("Welcome back!");
-    window.location.assign("/admin/dashboard");
   };
 
   const handleSetup = async (e: React.FormEvent) => {
@@ -128,7 +130,7 @@ export default function AdminLogin({ initialMode }: { initialMode: "signin" | "s
           <p className="mt-1 text-sm text-navy-foreground/70">
             {mode === "setup"
               ? "First time here - set up your admin login."
-              : "Manage vehicle selling enquiries, seller details and enquiries."}
+              : "Manage celebration enquiries and customer details."}
           </p>
         </div>
 
@@ -143,6 +145,8 @@ export default function AdminLogin({ initialMode }: { initialMode: "signin" | "s
                 <Label htmlFor="email">Email</Label>
                 <Input
                   id="email"
+                  required
+                  disabled={busy}
                   type="email"
                   autoComplete="email"
                   className="h-11"
@@ -155,6 +159,8 @@ export default function AdminLogin({ initialMode }: { initialMode: "signin" | "s
                 <Label htmlFor="password">Password</Label>
                 <Input
                   id="password"
+                  required
+                  disabled={busy}
                   type="password"
                   autoComplete={mode === "setup" ? "new-password" : "current-password"}
                   className="h-11"

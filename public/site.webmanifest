@@ -1,16 +1,16 @@
 {
-  "name": "Zapiboo - Sell Your Used Vehicle",
+  "name": "Zapiboo — Decorations & Celebrations",
   "short_name": "Zapiboo",
-  "description": "Sell used cars, bikes, scooters, SUVs, commercial and electric vehicles in Bangalore.",
+  "description": "Birthday decorations, parties and celebrations in Bangalore",
   "icons": [
     {
-      "src": "/android-chrome-192x192.png?v=vehicle2026",
+      "src": "/android-chrome-192x192.png?v=events20261206",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/android-chrome-512x512.png?v=vehicle2026",
+      "src": "/android-chrome-512x512.png?v=events20261206",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

@@ -5,7 +5,7 @@ import { breadcrumbSchema } from "@/lib/seo";
 export const metadata = pageMetadata(
   "/terms",
   "Terms of service | Zapiboo",
-  "The terms for Zapiboo's used vehicle selling enquiries.",
+  "The terms for Zapiboo's celebration planning enquiries.",
 );
 export default function Page() {
   return (

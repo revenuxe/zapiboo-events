@@ -1,11 +1,10 @@
 "use client";
 
-import { useState } from "react";
-import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-import { Menu, ArrowRight, User as UserIcon, LogOut, ClipboardList, Heart } from "lucide-react";
-import { useDataCache } from "@/hooks/use-data-cache";
-import { Button } from "@/components/ui/button";
+import { useRef, useState } from "react";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
+import Image from "next/image";
+import { usePathname } from "next/navigation";
+import { ArrowUpRight, ChevronDown, Grid2X2, MapPin, Menu } from "lucide-react";
 import { Sheet, SheetContent, SheetTrigger, SheetTitle } from "@/components/ui/sheet";
 import {
   DropdownMenu,
@@ -15,194 +14,192 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { ChatsLink } from "@/components/chats/ChatsLink";
 import { Logo } from "@/components/Logo";
-import { headerNavLinks as navLinks } from "@/lib/site-data";
-import { cn } from "@/lib/utils";
-import { supabase } from "@/integrations/supabase/client";
-import { useAuth, displayName, initials } from "@/hooks/use-auth";
+import { familyServices } from "@/lib/family-service-catalog";
+
+const primaryLinks = [
+  { to: "/bangalore/birthday-decoration", label: "Birthdays" },
+  { to: "/bangalore/kids-birthday-party", label: "Kids parties" },
+  { to: "/bangalore/candlelight-dinner", label: "Experiences" },
+];
+const primaryIds = new Set(["birthday-decoration", "kids-birthday-party", "candlelight-dinner"]);
+const moreServices = familyServices.filter((service) => !primaryIds.has(service.id));
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const focusEnquiryAfterClose = useRef(false);
   const pathname = usePathname();
-  const router = useRouter();
-  const qc = useDataCache();
-  const { user } = useAuth();
-
-  const signOut = async () => {
-    await qc.clear();
-    await supabase.auth.signOut();
-    router.replace("/");
-  };
-
+  const active = (path: string) => pathname === path || pathname.startsWith(path + "/");
+  const moreActive = moreServices.some((service) => active("/bangalore/" + service.id));
   return (
-    <header
-      className={cn(
-        "sticky top-0 z-50 w-full border-b backdrop-blur-xl",
-        pathname !== "/pickup"
-          ? "border-transparent bg-[#edf5ff]"
-          : "border-border/60 bg-background/85",
-      )}
-    >
-      <div className="mx-auto flex h-16 max-w-7xl items-center gap-4 px-4 sm:px-6 lg:px-8">
-        <Logo className="shrink-0" imageClassName="h-10 md:h-11" />
-
-        <nav className="hidden flex-1 items-center justify-center gap-2 xl:flex">
-          {navLinks.map((link) => {
-            const active = pathname === link.to;
-            return (
-              <Link
-                key={link.to}
-                href={link.to}
-                className={cn(
-                  "rounded-full px-3 py-2 text-sm font-medium transition-colors",
-                  active
-                    ? "bg-primary/10 text-primary"
-                    : "text-muted-foreground hover:text-foreground hover:bg-secondary/60",
-                )}
-              >
-                {link.label}
-              </Link>
-            );
-          })}
-          <Link href="/marketplace/saved" className="rounded-full px-3 py-2 text-sm font-medium text-foreground hover:bg-secondary/60">Saved</Link>
-          {user && (
+    <header className="celebration-header">
+      <div className="celebration-header-inner">
+        <div className="celebration-header-brand">
+          <Logo
+            className="celebration-header-logo"
+            imageClassName="celebration-header-logo-image"
+          />
+          <Link
+            className="celebration-header-city"
+            href="/areas"
+            aria-label="Explore celebration areas in Bengaluru"
+          >
+            <span className="celebration-header-city-icon">
+              <MapPin size={16} />
+            </span>
+            <span>
+              <small>Celebrating in</small>
+              <strong>
+                Bengaluru <ChevronDown size={12} />
+              </strong>
+            </span>
+          </Link>
+        </div>
+        <nav className="celebration-header-nav" aria-label="Main navigation">
+          {primaryLinks.map((link) => (
             <Link
-              href="/marketplace/my-listings"
-              className={cn(
-                "rounded-full px-3 py-2 text-sm font-medium transition-colors",
-                pathname === "/marketplace/my-listings"
-                  ? "bg-primary/10 text-primary"
-                  : "text-muted-foreground hover:bg-secondary/60 hover:text-foreground",
-              )}
+              key={link.to}
+              href={link.to}
+              aria-current={active(link.to) ? "page" : undefined}
+              className={active(link.to) ? "is-active" : ""}
             >
-              My Listings
+              {link.label}
             </Link>
-          )}
-        </nav>
-
-        <div className="ml-auto flex shrink-0 items-center gap-2">
-          <ChatsLink />
-          <div className="hidden items-center gap-2 xl:flex">
-            {user ? (
-              <DropdownMenu>
-                <DropdownMenuTrigger asChild>
-                  <button
-                    className="flex items-center gap-2 rounded-full border border-border bg-card py-1 pl-1 pr-3 text-sm font-medium transition-colors hover:bg-secondary"
-                    aria-label="Account menu"
-                  >
-                    <span className="flex size-8 items-center justify-center rounded-full bg-gradient-brand text-xs font-bold text-primary-foreground">
-                      {initials(user)}
-                    </span>
-                    <span className="max-w-28 truncate">{displayName(user)}</span>
-                  </button>
-                </DropdownMenuTrigger>
-                <DropdownMenuContent align="end" className="w-52">
-                  <DropdownMenuLabel className="truncate">{user.email}</DropdownMenuLabel>
-                  <DropdownMenuSeparator />
-                  <DropdownMenuItem asChild>
-                    <Link href="/account">
-                      <UserIcon className="size-4" /> My account
+          ))}
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <button className={`celebration-header-more${moreActive ? " is-active" : ""}`}>
+                <Grid2X2 size={14} />
+                More celebrations <ChevronDown size={13} />
+              </button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent
+              className="celebration-header-dropdown"
+              align="center"
+              sideOffset={20}
+              collisionPadding={16}
+            >
+              <DropdownMenuLabel className="celebration-header-dropdown-label">
+                A little magic for every occasion
+              </DropdownMenuLabel>
+              <div className="celebration-header-dropdown-grid">
+                {moreServices.map((service) => (
+                  <DropdownMenuItem asChild key={service.id}>
+                    <Link
+                      href={"/bangalore/" + service.id}
+                      className="celebration-header-category"
+                      aria-current={active("/bangalore/" + service.id) ? "page" : undefined}
+                    >
+                      <span style={{ backgroundColor: service.accent_color }}>
+                        <Image
+                          src={service.image_url}
+                          alt=""
+                          width={44}
+                          height={36}
+                          sizes="44px"
+                          quality={60}
+                        />
+                      </span>
+                      <span>
+                        <strong>{service.name}</strong>
+                        <small>{service.tagline}</small>
+                      </span>
+                      <ArrowUpRight size={13} />
                     </Link>
                   </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link href="/marketplace/my-listings">
-                      <ClipboardList className="size-4" /> My Listings
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild><Link href="/marketplace/saved"><Heart className="size-4"/>Saved vehicles</Link></DropdownMenuItem>
-                  <DropdownMenuSeparator />
-                  <DropdownMenuItem
-                    onClick={signOut}
-                    className="text-destructive focus:text-destructive"
-                  >
-                    <LogOut className="size-4" /> Sign out
-                  </DropdownMenuItem>
-                </DropdownMenuContent>
-              </DropdownMenu>
-            ) : (
-              <Button asChild variant="ghost" size="sm">
-                <Link href="/auth">Sign in</Link>
-              </Button>
-            )}
-            <Button asChild variant="hero" size="sm">
-              <Link href="/marketplace/sell">
-                Sell your vehicle
-                <ArrowRight />
-              </Link>
-            </Button>
-          </div>
-
-          <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger asChild className="xl:hidden">
-              <Button variant="ghost" size="icon" aria-label="Open menu">
-                <Menu />
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-[300px]">
-              <SheetTitle className="sr-only">Menu</SheetTitle>
-              <div className="mt-2 mb-8">
-                <Logo imageClassName="h-12" />
+                ))}
               </div>
-
-              {user && (
-                <div className="mb-5 flex items-center gap-3 rounded-2xl border border-border bg-card p-3">
-                  <span className="flex size-10 items-center justify-center rounded-full bg-gradient-brand text-sm font-bold text-primary-foreground">
-                    {initials(user)}
-                  </span>
-                  <div className="min-w-0">
-                    <p className="truncate text-sm font-semibold">{displayName(user)}</p>
-                    <p className="truncate text-xs text-muted-foreground">{user.email}</p>
-                  </div>
-                </div>
-              )}
-
-              <nav className="flex flex-col gap-1">
-                {navLinks.map((link) => (
+              <DropdownMenuSeparator />
+              <DropdownMenuItem asChild>
+                <Link href="/bangalore" className="celebration-header-all">
+                  Explore all celebrations <ArrowUpRight size={15} />
+                </Link>
+              </DropdownMenuItem>
+            </DropdownMenuContent>
+          </DropdownMenu>
+        </nav>
+        <div className="celebration-header-actions">
+          <Link
+            href="/contact"
+            className="celebration-header-plan"
+            aria-label="Plan your celebration"
+          >
+            <span className="celebration-header-plan-full">Plan your celebration</span>
+            <span className="celebration-header-plan-short">Let&apos;s plan</span>
+            <ArrowUpRight size={17} />
+          </Link>
+          <Sheet open={open} onOpenChange={setOpen}>
+            <SheetTrigger asChild>
+              <button type="button" className="celebration-header-menu" aria-label="Open menu">
+                <Menu size={21} />
+              </button>
+            </SheetTrigger>
+            <SheetContent
+              side="right"
+              className="celebration-mobile-menu"
+              onCloseAutoFocus={(event) => {
+                if (!focusEnquiryAfterClose.current) return;
+                focusEnquiryAfterClose.current = false;
+                event.preventDefault();
+                requestAnimationFrame(() =>
+                  window.dispatchEvent(new CustomEvent("zapiboo:enquiry")),
+                );
+              }}
+            >
+              <SheetTitle className="sr-only">Menu</SheetTitle>
+              <div className="celebration-mobile-brand">
+                <Logo imageClassName="h-9" />
+                <p>GOOD MOMENTS START HERE</p>
+              </div>
+              <Link
+                href="/areas"
+                className="celebration-mobile-city"
+                onClick={() => setOpen(false)}
+              >
+                <MapPin size={17} />
+                <span>
+                  Bengaluru<small>Find your neighbourhood</small>
+                </span>
+                <ArrowUpRight size={17} />
+              </Link>
+              <nav aria-label="Celebration categories" className="celebration-mobile-links">
+                {familyServices.map((service) => (
                   <Link
-                    key={link.to}
-                    href={link.to}
+                    key={service.id}
+                    href={"/bangalore/" + service.id}
                     onClick={() => setOpen(false)}
-                    className="rounded-lg px-3 py-3 text-base font-medium text-foreground hover:bg-secondary"
+                    aria-current={active("/bangalore/" + service.id) ? "page" : undefined}
                   >
-                    {link.label}
+                    <span
+                      className="celebration-mobile-thumbnail"
+                      style={{ backgroundColor: service.accent_color }}
+                    >
+                      <Image
+                        src={service.image_url}
+                        alt=""
+                        width={36}
+                        height={29}
+                        sizes="36px"
+                        quality={60}
+                      />
+                    </span>
+                    <span>{service.name}</span>
+                    <ArrowUpRight size={13} />
                   </Link>
                 ))}
-                {user && (
-                  <Link
-                    href="/marketplace/my-listings"
-                    onClick={() => setOpen(false)}
-                    className="flex items-center gap-2 rounded-lg px-3 py-3 text-base font-medium text-foreground hover:bg-secondary"
-                  >
-                    <ClipboardList className="size-4" /> My Listings
-                  </Link>
-                )}
-                <Link href="/marketplace/saved" onClick={() => setOpen(false)} className="flex items-center gap-2 rounded-lg px-3 py-3 text-base font-medium text-foreground hover:bg-secondary"><Heart className="size-4"/>Saved</Link>
               </nav>
+              <div className="celebration-mobile-bottom">
+                <Link
+                  href="/contact"
+                  className="celebration-header-plan"
+                  onClick={() => {
+                    focusEnquiryAfterClose.current = true;
+                    setOpen(false);
+                  }}
+                >
+                  Plan your celebration <ArrowUpRight size={17} />
+                </Link>
 
-              <div className="mt-6 flex flex-col gap-3">
-                <Button asChild variant="hero" size="lg" onClick={() => setOpen(false)}>
-                  <Link href="/marketplace/sell">
-                    Sell your vehicle
-                    <ArrowRight />
-                  </Link>
-                </Button>
-                {user ? (
-                  <Button
-                    variant="outline"
-                    size="lg"
-                    onClick={() => {
-                      setOpen(false);
-                      signOut();
-                    }}
-                  >
-                    <LogOut className="size-4" /> Sign out
-                  </Button>
-                ) : (
-                  <Button asChild variant="outline" size="lg" onClick={() => setOpen(false)}>
-                    <Link href="/auth">Sign in</Link>
-                  </Button>
-                )}
               </div>
             </SheetContent>
           </Sheet>

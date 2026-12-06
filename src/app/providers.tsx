@@ -13,6 +13,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { NavigationLoader } from "@/components/NavigationLoader";
 import { ServiceAvailability } from "@/components/ServiceAvailability";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { EnquiryForm } from "@/components/EnquiryForm";
 
 export function Providers({
   children,
@@ -53,21 +54,21 @@ function SiteShell({ children }: { children: ReactNode }) {
       </Suspense>
       <div className="flex min-h-screen flex-col">
         {!chromeless && <SiteHeader />}
-        <main
-          className={`flex-1 ${!chromeless && pathname !== "/" && pathname !== "/pickup" && !pathname.startsWith("/marketplace") && pathname !== "/chats" ? "editorial-pages" : ""}`}
-        >
+        <main className={`flex-1 ${!chromeless && pathname !== "/" ? "editorial-pages" : ""}`}>
           {children}
+          {!chromeless && (
+            <Suspense fallback={null}>
+              <EnquiryForm />
+            </Suspense>
+          )}
         </main>
-        {!chromeless &&
-          pathname !== "/repair" &&
-          !pathname.startsWith("/marketplace") &&
-          pathname !== "/chats" && <ServiceExplorer />}
-        {!chromeless && !pathname.startsWith("/marketplace/sell") && pathname !== "/chats" && (
-          <SiteFooter />
-        )}
+        {!chromeless && <ServiceExplorer />}
+        {!chromeless && <SiteFooter />}
       </div>
       <ServiceAvailability />
-      <Suspense fallback={null}><NavigationLoader /></Suspense>
+      <Suspense fallback={null}>
+        <NavigationLoader />
+      </Suspense>
       <Toaster position="top-center" richColors />
     </>
   );

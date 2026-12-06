@@ -5,8 +5,8 @@ import { breadcrumbSchema } from "@/lib/seo";
 
 export const metadata = pageMetadata(
   "/about",
-  "About Zapiboo | Sell Your Used Vehicle in Bangalore",
-  "Learn how Zapiboo helps owners in Bangalore start selling used cars, bikes, scooters, SUVs, commercial and electric vehicles.",
+  "About Zapiboo | Celebrate Special Moments in Bangalore",
+  "Explore birthday decorations, parties, romantic experiences and celebration enquiries in Bangalore with Zapiboo.",
 );
 
 export default function Page() {

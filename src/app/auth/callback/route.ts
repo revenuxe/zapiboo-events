@@ -14,11 +14,7 @@ export async function GET(request: NextRequest) {
     const { error } = await supabase.auth.exchangeCodeForSession(code);
     if (!error) return NextResponse.redirect(new URL(next, origin));
   }
-  if (next.startsWith("/marketplace/sell")) {
-    const retry = new URL(next, origin);
-    retry.searchParams.set("authError", "callback");
-    return NextResponse.redirect(retry);
-  }
+
   const retry = new URL("/auth", origin);
   retry.searchParams.set("error", "callback");
   retry.searchParams.set("redirectTo", next);

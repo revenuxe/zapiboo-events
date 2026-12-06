@@ -20,19 +20,19 @@ export default function Page() {
             name: homepageSearch.title,
             primaryImageOfPage: {
               "@type": "ImageObject",
-              contentUrl: absoluteUrl("/vehicles/used-suvs-light.webp"),
-              url: absoluteUrl("/vehicles/used-suvs-light.webp"),
-              caption: "Used SUV on a light background",
+              contentUrl: absoluteUrl("/services/celebrations/birthday-decoration.webp"),
+              url: absoluteUrl("/services/celebrations/birthday-decoration.webp"),
+              caption: "Birthday celebration decorations",
             },
           },
           serviceSchema("/"),
           breadcrumbSchema([{ name: "Home", path: "/" }]),
           faqSchema(familyFaqs.map(([question, answer]) => ({ question, answer }))),
           itemListSchema(
-            "Used vehicle selling services in Bangalore",
+            "Celebration and decoration services in Bangalore",
             familyServices.map((service) => ({
               name: service.name,
-              path: `/services/${service.id}`,
+              path: `/bangalore/${service.id}`,
             })),
           ),
         ]}

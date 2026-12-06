@@ -1,6 +1,6 @@
 import { HomeCollectionSupport } from "@/components/HomeSections";
 import { LandingHero } from "@/components/LandingHero";
-import Link from "next/link";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
 import { ArrowUpRight, MapPin } from "lucide-react";
 import { serviceAreas, breadcrumbSchema, itemListSchema } from "@/lib/seo";
 import { pageMetadata } from "@/lib/metadata";
@@ -9,8 +9,8 @@ import { JsonLd } from "@/components/JsonLd";
 
 export const metadata = pageMetadata(
   "/areas",
-  "Used Vehicle Selling Near You in Bangalore | Zapiboo Areas",
-  "Sell your used car, bike, scooter or other vehicle in Bangalore. Explore Whitefield, HSR Layout, Hebbal, Nagawara and more.",
+  "Celebration Decorations Near You in Bangalore | Zapiboo Areas",
+  "Plan birthday decorations, parties and celebrations in Bangalore. Explore Whitefield, HSR Layout, Hebbal, Nagawara and more.",
 );
 
 export default function AreasPage() {
@@ -33,14 +33,14 @@ export default function AreasPage() {
         eyebrow="IN YOUR NEIGHBOURHOOD"
         title={
           <>
-            Vehicle sales. <span>Near you.</span>
+            Celebrations. <span>Near you.</span>
           </>
         }
-        description="Ready to sell your used vehicle? Choose your Bangalore neighbourhood and share your car, bike, scooter or commercial vehicle details."
-        image="/vehicles/used-bikes-light.webp"
+        description="Plan your celebration in Bangalore. Choose your neighbourhood and share your occasion, date, venue and theme."
+        image="/services/birthday-events.webp"
         imageAlt="New adventures, closer to home"
         href="/contact"
-        action="Sell your vehicle"
+        action="Plan your celebration"
       />
 
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
@@ -51,7 +51,7 @@ export default function AreasPage() {
         </div>
         <h2 className="text-2xl font-bold">Choose your area</h2>
         <p className="mt-3 text-muted-foreground">
-          Sell your vehicle and send an enquiry for your neighbourhood.
+          Plan your celebration and send an enquiry for your neighbourhood.
         </p>
         <nav
           aria-label="All service areas"

@@ -4,43 +4,49 @@ import { HomeServiceGuide } from "@/components/HomeServiceGuide";
 import { HomePreparation, HomeFinalCta } from "@/components/HomeSections";
 import { serviceAreas } from "@/lib/seo";
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowUpRight, ChevronDown, Car, Check } from "lucide-react";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
+import { ArrowUpRight, ChevronDown, PartyPopper, Check } from "lucide-react";
 export default function Home() {
   return (
     <div className="modern-home">
       <HomeHero />
-      <section id="sell-categories" className="home-shell home-section">
+      <section id="celebration-categories" className="home-shell home-section">
         <div className="home-section-heading">
           <div>
-            <span className="home-eyebrow">WHAT ARE YOU SELLING?</span>
+            <span className="home-eyebrow">WHAT ARE YOU CELEBRATING?</span>
             <h2>
-              Every vehicle.
-              <br />A new possibility.
+              Every celebration.
+              <br />A beautiful possibility.
             </h2>
           </div>
           <p>
-            From your first bike to the family car.
+            From first birthdays to golden anniversaries.
             <br />
-            Choose your vehicle to get started.
+            Choose your occasion to get started.
           </p>
         </div>
         <div className="home-category-grid">
           {familyServices.map((c, i) => (
             <Link
               key={c.id}
-              href={"/marketplace?category=" + c.id}
+              href={"/bangalore/" + c.id}
               className="home-category-card"
               style={{ backgroundColor: c.accent_color }}
             >
               <div className="home-category-top">
-                <span>0{i + 1}</span>
+                <span>{String(i + 1).padStart(2, "0")}</span>
                 <span className="home-category-arrow">
                   <ArrowUpRight size={20} />
                 </span>
               </div>
               <div className="home-category-image">
-                <Image src={c.image_url} alt={c.name} fill sizes="(min-width:1024px) 350px, 46vw" />
+                <Image
+                  src={c.image_url}
+                  alt={c.name}
+                  fill
+                  sizes="(max-width: 639px) 46vw, (max-width: 1199px) 30vw, 350px"
+                  quality={60}
+                />
               </div>
               <div className="home-category-caption">
                 <h3>{c.name}</h3>
@@ -50,9 +56,9 @@ export default function Home() {
           ))}
         </div>
         <div className="home-category-foot">
-          <Car size={16} />
-          <p>One place for your next move.</p>
-          <span>Cars, bikes, scooters and more.</span>
+          <PartyPopper size={16} />
+          <p>One place for your special moments.</p>
+          <span>Decorations, experiences, gifts and more.</span>
         </div>
       </section>
       <HomeServiceGuide />
@@ -62,12 +68,12 @@ export default function Home() {
             <div>
               <span className="home-eyebrow">THREE SIMPLE STEPS</span>
               <h2>
-                Your vehicle sale.
+                Your celebration.
                 <br />
-                Made clearer.
+                Made personal.
               </h2>
             </div>
-            <Link href="/marketplace/sell" className="home-text-link">
+            <Link href="/contact" className="home-text-link">
               Get started <ArrowUpRight size={20} />
             </Link>
           </div>
@@ -76,7 +82,7 @@ export default function Home() {
               <article key={s.title} className="home-step">
                 <div className="home-step-top">
                   <span className="home-step-number">0{i + 1}</span>
-                  <Car size={25} />
+                  <PartyPopper size={25} />
                 </div>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
@@ -89,29 +95,29 @@ export default function Home() {
         <div className="home-pickup-grid">
           <div className="home-pickup-photo">
             <Image
-              src="/vehicles/used-suvs-light.webp"
-              alt="Used SUV ready for its next owner"
+              src="/services/birthday-events.webp"
+              alt="Birthday celebration decorations"
               fill
               sizes="(min-width:1024px) 550px, 90vw"
               className="object-contain"
             />
           </div>
           <div className="home-pickup-copy">
-            <span className="home-eyebrow">MOVE ON WITH CONFIDENCE</span>
+            <span className="home-eyebrow">CELEBRATE YOUR WAY</span>
             <h2>
-              Your old vehicle.
+              Your special occasion.
               <br />
-              Your next opportunity.
+              Your kind of magic.
             </h2>
             <p>
-              Upgrading, changing your commute or making room for something new? Start with your
-              vehicle details and get a clear understanding of the selling process.
+              A birthday at home, a romantic surprise or a milestone with your family? Share your
+              ideas and plan a celebration around the people you love.
             </p>
             <ul>
               {[
-                "Share the make, model, year and kilometres driven",
-                "Discuss condition, service history and inspection",
-                "Confirm the offer, payment and ownership transfer",
+                "Share your date, venue, theme and budget",
+                "Explore decorations, experiences and party extras",
+                "Confirm inclusions, setup timing and payment",
               ].map((t) => (
                 <li key={t}>
                   <Check size={17} />
@@ -119,8 +125,8 @@ export default function Home() {
                 </li>
               ))}
             </ul>
-            <Link href="/marketplace/sell" className="home-button">
-              Tell us about your vehicle <ArrowUpRight size={19} />
+            <Link href="/contact" className="home-button">
+              Tell us about your celebration <ArrowUpRight size={19} />
             </Link>
           </div>
         </div>
@@ -130,7 +136,7 @@ export default function Home() {
         <div className="home-section-heading">
           <div>
             <span className="home-eyebrow">IN YOUR NEIGHBOURHOOD</span>
-            <h2>Sell your vehicle in Bangalore.</h2>
+            <h2>Birthday decoration in Bangalore.</h2>
           </div>
           <p>Find your area and start a conversation.</p>
         </div>
@@ -149,7 +155,7 @@ export default function Home() {
             <span className="home-eyebrow">GOOD QUESTIONS</span>
             <h2>
               A little clarity.
-              <br />A smoother sale.
+              <br />A happier celebration.
             </h2>
             <p>
               Need help? <Link href="/contact">Talk to our team</Link>

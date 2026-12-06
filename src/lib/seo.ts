@@ -4,8 +4,18 @@ export const siteUrl = "https://www.zapiboo.com";
 
 export const businessContact = {
   name: "Zapiboo",
+  telephone: "+919886285028",
+  displayPhone: "+91 98862 85028",
+  phoneHref: "tel:+919886285028",
+  streetAddress: "575, 8th Main Rd, HBR Layout 5th Block, HRBR Layout, Nagavara",
+  addressLocality: "Bengaluru",
+  addressRegion: "Karnataka",
+  postalCode: "560043",
+  address: "575, 8th Main Rd, HBR Layout 5th Block, HRBR Layout, Nagavara, Bengaluru, Karnataka 560043",
+  mapsHref: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("575, 8th Main Rd, HBR Layout 5th Block, HRBR Layout, Nagavara, Bengaluru, Karnataka 560043"),
   email: "zapiboo.com@gmail.com",
   emailHref: "mailto:zapiboo.com@gmail.com",
+  whatsappHref: "https://wa.me/919886285028",
 };
 
 export type ServiceArea = {
@@ -100,47 +110,41 @@ export function absoluteUrl(path = "/") {
   return `${siteUrl}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
-export function organizationSchema(path = "/") {
+export function organizationSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": ["Organization", "LocalBusiness"],
-    "@id": `${siteUrl}/#organization`,
+    "@type": "LocalBusiness",
+    "@id": (siteUrl + "/#organization"),
     name: businessContact.name,
     url: siteUrl,
-    logo: `${siteUrl}/zapiboo-logo.webp`,
+    description: "Birthday decorations, balloon decor, parties and celebration services in Bengaluru, based in HBR Layout.",
+    logo: absoluteUrl("/zapiboo-events-logo.webp"),
+    image: absoluteUrl("/services/celebrations/birthday-decoration.webp"),
+    telephone: businessContact.telephone,
     email: businessContact.email,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: businessContact.streetAddress,
+      addressLocality: businessContact.addressLocality,
+      addressRegion: businessContact.addressRegion,
+      postalCode: businessContact.postalCode,
+      addressCountry: "IN",
+    },
+    hasMap: businessContact.mapsHref,
+    areaServed: { "@type": "City", name: "Bengaluru", alternateName: "Bangalore" },
     contactPoint: {
       "@type": "ContactPoint",
+      telephone: businessContact.telephone,
       email: businessContact.email,
       contactType: "customer service",
       areaServed: "IN",
-      availableLanguage: ["en", "hi", "kn"],
-    },
-    areaServed: serviceAreas.map((area) => ({
-      "@type": "Place",
-      name: `${area.name}, Bangalore`,
-    })),
-    makesOffer: {
-      "@type": "Offer",
-      itemOffered: {
-        "@type": "Service",
-        name: "Used vehicle selling services in Bangalore",
-      },
     },
   };
 }
 
-export function localBusinessSchema(path: string) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "@id": `${absoluteUrl(path)}#localbusiness`,
-    name: businessContact.name,
-    url: absoluteUrl(path),
-    parentOrganization: { "@id": `${siteUrl}/#organization` },
-    email: businessContact.email,
-    areaServed: { "@type": "City", name: "Bangalore" },
-  };
+// Every page describes the same business, rather than inventing local branches.
+export function localBusinessSchema(_path: string) {
+  return { "@context": "https://schema.org", "@type": "WebPage", url: absoluteUrl(_path), about: { "@id": (siteUrl + "/#organization") } };
 }
 export function websiteSchema() {
   return {
@@ -156,15 +160,16 @@ export function serviceSchema(path: string, area?: ServiceArea, serviceName?: st
   const name =
     serviceName ??
     (area
-      ? `Used vehicle selling services in ${area.name}, Bangalore`
-      : "Used vehicle selling services in Bangalore");
+      ? `Celebration and decoration services in ${area.name}, Bangalore`
+      : "Celebration and decoration services in Bangalore");
 
   return {
     "@context": "https://schema.org",
     "@type": "Service",
     "@id": `${absoluteUrl(path)}#service`,
     name,
-    serviceType: serviceName ?? "Used vehicle selling enquiries",
+    serviceType: serviceName ?? "Celebration and decoration services",
+    mainEntityOfPage: absoluteUrl(path),
     provider: { "@id": `${siteUrl}/#organization` },
     areaServed: {
       "@type": "Place",
@@ -235,7 +240,7 @@ export function blogPostingSchema(input: {
       url: siteUrl,
       logo: {
         "@type": "ImageObject",
-        url: `${siteUrl}/favicon.png`,
+        url: `${siteUrl}/zapiboo-events-logo.webp`,
       },
     },
   };

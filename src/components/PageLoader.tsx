@@ -1,4 +1,4 @@
-import logoAsset from "@/assets/zapiboo-brand.webp";
+import logoAsset from "@/assets/zapiboo-events.webp";
 const logo = logoAsset.src;
 import { cn } from "@/lib/utils";
 
@@ -29,7 +29,7 @@ export function PageLoader({
         <span className="zap-loader-orb zap-loader-orb-one" />
         <span className="zap-loader-orb zap-loader-orb-two" />
         <span className="zap-loader-logo">
-          <img src={logo} alt="" aria-hidden className="h-7 w-auto" />
+          <img src={logo} alt="" aria-hidden width={800} height={275} className="h-auto w-24" />
         </span>
       </div>
       {label && (

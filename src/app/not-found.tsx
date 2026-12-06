@@ -1,5 +1,5 @@
 import { HeadingText } from "@/components/HeadingText";
-import Link from "next/link";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
 
 export default function NotFound() {
   return (
@@ -10,7 +10,7 @@ export default function NotFound() {
           <HeadingText>We could not find that page.</HeadingText>
         </h1>
         <p className="mx-auto mt-4 max-w-lg leading-relaxed text-muted-foreground">
-          The link may be out of date, or the page may have moved. You can explore vehicle
+          The link may be out of date, or the page may have moved. You can explore celebration
           categories, learn how Zapiboo works, or contact our Bangalore team.
         </p>
         <nav aria-label="Helpful pages" className="mt-8 grid gap-3 sm:grid-cols-2">

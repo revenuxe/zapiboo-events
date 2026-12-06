@@ -1,5 +1,5 @@
 import Link from "next/link";
-import logoAsset from "@/assets/zapiboo-brand.webp";
+import logoAsset from "@/assets/zapiboo-events.webp";
 const logo = logoAsset.src;
 import { cn } from "@/lib/utils";
 
@@ -16,10 +16,10 @@ export function Logo({
     <Link href="/" aria-label="Zapiboo home" className={cn("inline-flex items-center", className)}>
       <img
         src={logo}
-        alt="Zapiboo - Sell Your Used Vehicle"
-        width={1542}
-        height={404}
-        className={cn("h-10 w-auto md:h-12", imageClassName, invert && "")}
+        alt="Zapiboo � Celebrate your moments."
+        width={800}
+        height={275}
+        className={cn("h-10 w-auto md:h-12", imageClassName, invert && "rounded-lg bg-white p-2")}
       />
     </Link>
   );

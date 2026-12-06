@@ -1,0 +1,15 @@
+{
+  "tool": "built-in image_gen",
+  "sharedPrompt": "Use case: stylized-concept. Asset: celebration service website card illustration, one isolated subject on genuinely transparent background. Style: polished adorable 3D clay illustration, rounded forms, softly sculpted materials, warm pastel colours, gentle studio lighting, consistent family-friendly premium look. Composition: compact centered landscape 4:3 composition with entire subject visible and generous 10 percent clear margins, no cropping. Transparent background, no scenery rectangle, no text, no letters, no watermark.",
+  "subjects": {
+    "birthday-decoration": "An elegant birthday decoration setup: golden and peach balloon arch around a small round cake pedestal, a birthday cake with candles, wrapped presents. No people.",
+    "anniversary-decoration": "An affectionate adult Indian couple standing beside a small anniversary cake, heart shaped rose arrangement and two pink heart balloons. No children.",
+    "baby-shower-decoration": "A baby celebration setup with a beautiful wicker cradle, soft teddy bear, crescent moon and pastel lavender and mint balloon cluster. No people.",
+    "candlelight-dinner": "A romantic candlelight dinner for two: intimate round table with two chairs, candles, flowers and tiny warm string lights over a simple pergola. No people.",
+    "housewarming-decoration": "A traditional Indian celebration entrance: small carved doorway decorated with marigold garlands, brass diyas, banana leaves and a colourful rangoli. No people.",
+    "corporate-event-decoration": "A corporate celebration setup: compact navy podium, two gold stanchions, stylised ribbon cutting ribbon and tasteful blue and gold balloon columns. No people, no text or logos.",
+    "gifts-surprises": "An abundant thoughtful gift arrangement: three ribbon wrapped pastel gift boxes, a bouquet of pink flowers, chocolate hamper and two small balloons. No people.",
+    "party-add-ons": "A cheerful Indian magician with top hat and wand, a small colourful magic table, a balloon animal and confetti, representing party entertainment. Single adult character.",
+    "wedding-decoration": "Use case: stylized-concept. A standalone website service card illustration for Wedding Celebrations in Bangalore. A beautiful Indian wedding mandap with four carved ivory and gold pillars, cascading pink and white flower garlands, a small sacred fire in a ceremonial bowl, and two ornate empty wedding seats. No people. Polished adorable premium 3D clay illustration, rounded forms, softly sculpted materials, warm pastel colours, gentle studio lighting, matching a family celebration website. Compact centered landscape 4:3 composition, entire subject visible with 10% clear margins. Genuinely transparent background; no background rectangle, no text, no letters, no logo or watermark."
+  }
+}

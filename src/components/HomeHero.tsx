@@ -2,52 +2,80 @@
 
 import { familyServices, type FamilyService } from "@/lib/family-service-catalog";
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowUpRight, MapPin, Car, ShieldCheck } from "lucide-react";
-import { useAuth } from "@/hooks/use-auth";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
+import { ArrowUpRight, MapPin, PartyPopper, ShieldCheck } from "lucide-react";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { businessContact } from "@/lib/seo";
+
 export function HomeHero({
   categories = familyServices,
+  detail,
 }: {
   categories?: readonly FamilyService[];
+  detail?: {
+    title: string;
+    description: string;
+    image: string;
+    secondaryImage: string;
+    href: string;
+    relatedHref: string;
+    relatedName: string;
+    label: string;
+  };
 }) {
-  const { user } = useAuth();
-  const sellHref = user
-    ? "/marketplace/sell"
-    : "/auth?redirectTo=%2Fmarketplace%2Fsell";
+  const sellHref = detail?.href ?? "/contact";
+  const whatsappHref =
+    businessContact.whatsappHref +
+    "?text=" +
+    encodeURIComponent(
+      detail
+        ? `Hi Zapiboo, I would like to enquire about ${detail.title} in Bangalore. Could you help me with availability and details?`
+        : "Hi Zapiboo, I would like to plan a celebration in Bangalore. Could you help me with availability and details?",
+    );
 
   return (
     <section
-      id="sell-vehicle"
+      id="plan-celebration"
       className="home-hero"
-      aria-label="Sell your used vehicle in Bangalore"
+      aria-label="Plan your celebration in Bangalore"
     >
       <div className="home-shell home-hero-grid">
         <div className="home-hero-copy">
           <span className="home-eyebrow">
             <span className="home-status-dot" />
-            CARS, BIKES, SCOOTERS & MORE
+            {detail?.label ?? "BIRTHDAYS, SURPRISES & MORE"}
           </span>
           <h1>
-            Sell your used
+            {detail?.title ?? "Celebrate your"}
             <br />
             <span className="home-loved">
-              vehicle.
+              {detail ? "in Bangalore." : "moments."}
               <svg viewBox="0 0 400 20" aria-hidden="true">
                 <path d="M4 14 Q180 -5 394 10" />
               </svg>
             </span>
           </h1>
           <p>
-            A new journey starts with a simple step. Sell your used car, bike, scooter or commercial
-            vehicle in Bangalore. Share the details and let&apos;s talk about what comes next.
+            {detail?.description ?? (
+              <>
+                Birthday decoration in Bangalore, joyful kids’ parties and thoughtful surprises.
+                Share your occasion and let&apos;s make your next celebration personal.
+              </>
+            )}
           </p>
           <div className="home-hero-actions">
             <Link href={sellHref} className="home-button">
-              Sell your vehicle <ArrowUpRight size={20} />
+              Plan your celebration <ArrowUpRight size={20} />
             </Link>
-            <Link href="/marketplace" className="home-whatsapp-button">
-              Browse listings <ArrowUpRight size={18} />
-            </Link>
+            <a
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="home-whatsapp-button"
+            >
+              <WhatsAppIcon className="size-[18px]" monochrome />
+              Chat on WhatsApp <ArrowUpRight size={18} />
+            </a>
           </div>
           <div className="home-hero-notes">
             <span>
@@ -60,20 +88,23 @@ export function HomeHero({
             </span>
           </div>
         </div>
-        <div className="home-collage" aria-label="Used cars and bikes">
+        <div className="home-collage" aria-label="Celebration inspiration">
           <span className="home-collage-orbit" />
           <div className="home-mini-note">
-            <Car size={18} />
-            Your next chapter.
+            <PartyPopper size={18} />
+            Your special moment.
           </div>
-          <Link href="/marketplace?category=used-cars" className="home-display-card home-display-toys">
+          <Link
+            href={detail?.href ?? "/bangalore/birthday-decoration"}
+            className="home-display-card home-display-toys"
+          >
             <div className="home-display-label">
-              <span>SELL USED CARS</span>
+              <span>{detail?.label ?? "BIRTHDAY DECORATIONS"}</span>
               <ArrowUpRight size={18} />
             </div>
             <Image
-              src={categories[0].image_url}
-              alt="Silver hatchback car on a light background"
+              src={detail?.image ?? categories[0].image_url}
+              alt={detail?.title ?? "Birthday party decorations"}
               width={440}
               height={330}
               sizes="(max-width: 639px) 68vw, 360px"
@@ -81,28 +112,36 @@ export function HomeHero({
             />
             <div className="home-display-bottom">
               <strong>
-                New roads.
+                Big moments.
                 <br />
-                New possibilities.
+                Beautiful memories.
               </strong>
               <span className="home-round-arrow">
                 <ArrowUpRight size={22} />
               </span>
             </div>
           </Link>
-          <Link href="/marketplace?category=used-bikes" className="home-display-card home-display-books">
-            <span>SELL USED BIKES</span>
-            <Image src={categories[1].image_url} alt="Used motorcycle" width={200} height={170} />
+          <Link
+            href={detail?.relatedHref ?? "/bangalore/kids-birthday-party"}
+            className="home-display-card home-display-books"
+          >
+            <span>{detail?.relatedName ?? "KIDS’ PARTIES"}</span>
+            <Image
+              src={detail?.secondaryImage ?? categories[1].image_url}
+              alt="Birthday celebration inspiration"
+              width={200}
+              height={170}
+            />
             <strong>
-              Ready to move on <ArrowUpRight size={15} />
+              Made for their big day <ArrowUpRight size={15} />
             </strong>
           </Link>
           <div className="home-circle-stamp">
-            <Car size={23} />
+            <PartyPopper size={23} />
             <span>
-              SELL.
+              PLAN.
               <br />
-              MOVE FORWARD.
+              CELEBRATE.
             </span>
           </div>
           <div className="home-pickup-note">
@@ -110,16 +149,16 @@ export function HomeHero({
               <ShieldCheck size={21} />
             </span>
             <div>
-              <strong>Your vehicle. Your decision.</strong>
-              <small>Discuss the details before you commit.</small>
+              <strong>Your moments. Your decision.</strong>
+              <small>Plan the details with our team.</small>
             </div>
           </div>
         </div>
       </div>
       <div className="home-values-strip">
-        <span>Cars, bikes & more</span>
+        <span>Decorations, parties & more</span>
         <span aria-hidden="true">✳</span>
-        <span>Vehicle selling made simpler</span>
+        <span>Celebrations made simpler</span>
         <span aria-hidden="true">✳</span>
         <span>Made for Bangalore</span>
       </div>

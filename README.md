@@ -1,34 +1,19 @@
-﻿# Zapiboo Kids
+# Zapiboo
 
-Next.js 16 App Router website for selling pre-loved kids toys, books, clothing, baby gear, cycles and electronics in Bangalore. Includes category and area guides, a saved pickup flow, customer orders and an admin operations dashboard.
+Celebration decorations and experiences in Bangalore, using the existing Next.js design.
 
-## Run locally
+Run npm install, npm run dev, npm run build, npm run typecheck, npm run test:unit and npm run test:e2e.
 
-Use Node.js 22 or 24. Install with `npm ci`. Copy `.env.example` to ignored `.env.local` and set the Supabase public URL and publishable/anon key. Never expose service-role keys to the browser.
+The ten celebration categories and subcategories live in src/lib/family-service-catalog.ts. The initial commercial landing pages live in src/lib/celebration-pages.ts and use /bangalore/[service]. Old /services URLs redirect to the city-first canonical URL. Former vehicle marketplace and selling URLs return HTTP 410; listing APIs and chat code have been removed.
 
-The existing linked project can also be configured with `npm run supabase:login` and `npm run supabase:connect`. Run `npm run dev`; restart after changing environment variables.
+Enquiries use the event_enquiries and event_enquiry_activity tables in the connected Supabase project. Run npm run supabase:connect to populate the ignored .env.local from your CLI login, then restart Next.js. Apply the event migration with the Supabase CLI before submitting enquiries. Existing historical SQL migrations and customer records remain intact; the event application does not read vehicle or pickup tables.
 
-## Database and launch state
+Every public page includes the shared enquiry form. Enquiry CTAs scroll to its first field and preserve the chosen service, option and neighbourhood. Date, budget, email and special requests are optional. POST /api/enquiries validates input and uses a restricted submission function that returns a receipt without exposing customer records. A stable submission identifier prevents duplicates when retrying an uncertain request. Valid enquiries flagged by the spam heuristic are retained for review, rather than silently discarded.
 
-Apply the migrations in `supabase/migrations` before running the current admin UI. Migration `20261110120000_secure_kids_pickup_operations.sql` separates private operational notes, secures pickup photo storage, enables admin seller-profile reads and restricts customer cancellation writes. It was applied and verified against the linked Zapiboo Kids project on 10 November 2026.
+The event administrator workspace at /admin/dashboard includes a searchable and paginated inbox, event calendar, guest-inclusive customer contacts and service library. Records track event date, budget, source page, planning status, internal notes, quote amount and follow-up time. Updates use version checks to avoid overwriting another administrator's changes, and create an activity trail. Archive and restore preserve enquiry history. The inbox refreshes every 15 seconds and on window focus. Event times are shown in India Standard Time.
 
-Pickup requests are open (`servicesPaused = false` in `src/lib/launch-status.ts`). Customers can submit their item details, address and preferred slot. Phone and WhatsApp support use +91 9886579923. Staff confirm availability and update request statuses; WhatsApp links open a chat with a prefilled message rather than sending automated notifications.
+Only existing administrator accounts can access event records or operational APIs. Anonymous visitors receive a receipt from submission; ordinary signed-in customers cannot read or update the administration tables. Server-only verification credentials are never exposed to the website.
 
-## Validation
+Run node scripts/verify-event-operations.mjs --live with the production site running on port 3100 for opt-in end-to-end database verification. It creates temporary test accounts and event enquiries, checks public forms, admin operations and access isolation, then removes the fixtures. Normal browser tests mock successful submissions and do not create customer enquiries.
 
-- `npm run typecheck`
-- `npm run test:unit`
-- `npm run build`
-- `npm run test:e2e` (requires Chromium: `npx playwright install chromium`)
-
-Browser tests run an isolated production server on port 3100. They cover public rendering, redirects, metadata, category/area content, mobile navigation and draft behavior. They do not use production credentials.
-
-For an explicit live integration test, run `node scripts/verify-live-operations.mjs --run-live-check` with a logged-in Supabase CLI available. The script reads privileged credentials only into memory, creates temporary test users and a pickup, checks database isolation and authenticated admin/customer UI, then removes its test resources. Set `SUPABASE_CLI_PATH` when the CLI is not in the Windows npm cache. Set `OPERATIONS_TEST_ORIGIN` to the running local site if it is not `http://localhost:3000`. This intentionally makes temporary writes to the linked project; do not run it as a routine public CI job.
-
-## Deploy
-
-Use the Next.js framework preset, `npm ci`, `npm run build` and `npm start`. Do not configure a static output directory. Set the public Supabase variables from `.env.example` in the hosting environment. Configure `https://www.zapiboo.com/auth/callback` and the correct preview callback URLs in Supabase Auth; verify Google OAuth and confirmation-email delivery on the actual deployed domain before opening pickups.
-
-`NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` is optional for HTML-tag Search Console verification. Submit the canonical sitemap after deploying. See `docs/seo-content-and-measurement.md` for the measurement plan and `docs/operations-launch-check.md` for verified operations and remaining launch checks.
-
-Category content is managed in `src/lib/selling-categories.ts` and `src/lib/seller-guides.ts`; area facts are in `src/lib/seo.ts` and `src/lib/bangalore-data.ts`. The Categories dashboard tab is a catalog preview, not a CMS.
+Prices, package inventory, checkout and booking confirmation are not invented. Confirmed bookings remain handled by the team.

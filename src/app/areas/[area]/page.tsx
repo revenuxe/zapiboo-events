@@ -1,4 +1,6 @@
-import Link from "next/link";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
+import Image from "next/image";
+import { ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
 import { LandingHero } from "@/components/LandingHero";
 import { HomeCollectionSupport } from "@/components/HomeSections";
@@ -43,27 +45,77 @@ export default async function AreaPage({ params }: Props) {
         eyebrow="IN YOUR NEIGHBOURHOOD"
         title={
           <>
-            Vehicle selling services in <span>{area.name}.</span>
+            Celebration services in <span>{area.name}.</span>
           </>
         }
         description={content.intro}
-        image="/vehicles/used-cars-light.webp"
-        imageAlt="Sell your used car in Bangalore"
+        image={familyServices[0].image_url}
+        imageAlt={`Birthday decoration inspiration for ${area.name}`}
         href={`/contact?area=${area.slug}`}
-        action="Sell your vehicle"
+        whatsappMessage={`Hi Zapiboo, I would like to plan a celebration in ${area.name}, Bangalore. Could you help me with availability and details?`}
+        action="Plan your celebration"
       />
-      <section className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
-        <h2 className="text-3xl font-bold">Explore vehicle selling services in {area.name}</h2>
-        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {familyServices.map((service) => (
-            <Link
-              key={service.id}
-              href={`/services/${service.id}?area=${area.slug}`}
-              className="rounded-2xl border border-border bg-card p-6"
-            >
-              <h3 className="text-xl font-bold">{service.name}</h3>
-              <p className="mt-3 text-muted-foreground">{service.description}</p>
-            </Link>
+      <section
+        className="home-shell service-options area-celebrations"
+        aria-labelledby="area-celebrations-heading"
+      >
+        <div className="service-options-heading">
+          <div>
+            <span className="home-eyebrow">IN YOUR NEIGHBOURHOOD</span>
+            <h2 id="area-celebrations-heading">
+              Your occasion.
+              <br />A little {area.name} magic.
+            </h2>
+          </div>
+          <p>
+            Explore decorations, experiences and thoughtful extras. Pick your occasion to see the
+            ideas and start planning.
+          </p>
+        </div>
+        <div className="celebration-editorial-grid">
+          {familyServices.map((service, index) => (
+            <article className="celebration-editorial-card" key={service.id}>
+              <Link
+                key={service.id}
+                href={`/bangalore/${service.id}?area=${area.slug}`}
+                className="service-option-link celebration-editorial-link area-service-card"
+              >
+                <div className="celebration-editorial-art">
+                  <span className="celebration-editorial-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span className="celebration-editorial-label">{area.name} · BENGALURU</span>
+                  <span
+                    className="celebration-editorial-thumbnail"
+                    style={{ backgroundColor: service.accent_color }}
+                  >
+                    <Image
+                      src={service.image_url}
+                      alt={`${service.name} illustration`}
+                      width={96}
+                      height={72}
+                      sizes="96px"
+                      quality={60}
+                    />
+                  </span>
+                </div>
+                <div className="celebration-editorial-copy">
+                  <h3>{service.name}</h3>
+                  <p>
+                    {service.tagline}. Explore the possibilities for your celebration in {area.name}
+                    .
+                  </p>
+                  <div className="area-service-previews">
+                    {service.types.slice(0, 2).map((type) => (
+                      <span key={type}>{type}</span>
+                    ))}
+                  </div>
+                  <span className="celebration-editorial-cta">
+                    Explore this celebration <ArrowUpRight size={17} />
+                  </span>
+                </div>
+              </Link>
+            </article>
           ))}
         </div>
       </section>
@@ -86,7 +138,7 @@ export default async function AreaPage({ params }: Props) {
         </div>
       </section>
       <ServiceFaqs
-        title={`Questions about vehicle selling services in ${area.name}`}
+        title={`Questions about celebration services in ${area.name}`}
         items={content.faqs}
       />
       <HomeCollectionSupport />

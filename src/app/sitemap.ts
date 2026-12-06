@@ -1,23 +1,18 @@
 import type { MetadataRoute } from "next";
-import { serviceAreas, absoluteUrl } from "@/lib/seo";
-import { familyServices } from "@/lib/family-service-catalog";
-export const revalidate = 3600;
+import { absoluteUrl, serviceAreas } from "@/lib/seo";
+import { celebrationPages } from "@/lib/celebration-pages";
+import { celebrationOptions, optionPath } from "@/lib/celebration-options";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     "/",
+    "/bangalore",
     "/areas",
-    "/marketplace",
     "/about",
     "/contact",
     "/privacy",
     "/terms",
-    ...serviceAreas.map((a) => `/areas/${a.slug}`),
-  ]
-    .map((path) => ({ url: absoluteUrl(path) }))
-    .concat(
-      familyServices.map((service) => ({
-        url: absoluteUrl(`/services/${service.id}`),
-        images: [absoluteUrl(service.image_url)],
-      })),
-    );
+    ...serviceAreas.map((a) => "/areas/" + a.slug),
+    ...celebrationPages.map((c) => "/bangalore/" + c.id),
+    ...celebrationOptions.map(optionPath),
+  ].map((p) => ({ url: absoluteUrl(p) }));
 }

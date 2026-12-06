@@ -2,15 +2,16 @@
 import { familyServices } from "@/lib/family-service-catalog";
 import { ContactActions } from "@/components/ContactActions";
 import { servicesPaused, openingSoonHref } from "@/lib/launch-status";
-import Link from "next/link";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
 import { Instagram, Youtube } from "lucide-react";
+import { businessContact } from "@/lib/seo";
 import { Logo } from "@/components/Logo";
 
 const columns = [
   {
     title: "Explore",
     links: [
-      { label: "Marketplace", to: "/marketplace" },
+      { label: "Celebrations", to: "/bangalore" },
       { label: "How it works", to: "/#how-it-works" },
       { label: "About us", to: "/about" },
       { label: "Service areas", to: "/areas" },
@@ -20,7 +21,7 @@ const columns = [
   {
     title: "Categories",
     links: [
-      ...familyServices.map((service) => ({ label: service.name, to: `/marketplace?category=${service.id}` })),
+      ...familyServices.map((service) => ({ label: service.name, to: `/bangalore/${service.id}` })),
     ],
   },
   {
@@ -41,7 +42,7 @@ export function SiteFooter() {
       column.title === "Categories"
         ? categories.map((category) => ({
             label: category.name,
-            to: `/marketplace?category=${category.id}`,
+            to: `/bangalore/${category.id}`,
           }))
         : column.links,
   }));
@@ -52,9 +53,13 @@ export function SiteFooter() {
           <div className="max-w-md">
             <Logo imageClassName="h-12 md:h-14" />
             <p className="mt-7 text-base leading-relaxed text-muted-foreground">
-              Sell your used car, bike, scooter, SUV, commercial or electric vehicle in Bangalore.
-              Start with your vehicle details.
+              Birthday decorations, kids’ parties, anniversaries and special experiences in Bangalore. Start with your occasion.
             </p>
+            <address className="mt-5 text-sm not-italic leading-relaxed text-muted-foreground">
+              <a href={businessContact.mapsHref} target="_blank" rel="noreferrer" className="hover:text-primary">{businessContact.address}</a>
+              <br />
+              <a href={businessContact.phoneHref} className="mt-2 inline-block font-semibold text-primary">{businessContact.displayPhone}</a>
+            </address>
             <ContactActions />
             <div className="mt-6 flex items-center gap-4">
               <a

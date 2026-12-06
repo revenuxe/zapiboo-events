@@ -1,11 +1,12 @@
 "use client";
 
-import { useAuth } from "@/hooks/use-auth";
 import { HeadingText } from "@/components/HeadingText";
 import Image from "next/image";
-import Link from "next/link";
+import { EnquiryLink as Link } from "@/components/EnquiryLink";
 import { ArrowUpRight, Heart, MapPin } from "lucide-react";
 import type { ReactNode } from "react";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
+import { businessContact } from "@/lib/seo";
 
 export function LandingHero({
   eyebrow,
@@ -16,6 +17,7 @@ export function LandingHero({
   image,
   imageAlt,
   children,
+  whatsappMessage,
 }: {
   eyebrow: string;
   title: ReactNode;
@@ -25,11 +27,9 @@ export function LandingHero({
   image?: string;
   imageAlt?: string;
   children?: ReactNode;
+  whatsappMessage?: string;
 }) {
-  const { user } = useAuth();
-  const sellHref = user
-    ? "/marketplace/sell"
-    : "/auth?redirectTo=%2Fmarketplace%2Fsell";
+  const sellHref = "/contact";
 
   return (
     <section className="landing-hero">
@@ -45,13 +45,26 @@ export function LandingHero({
           <p>{description}</p>
           {href && (
             <div className="home-hero-actions">
-              <Link href={sellHref} className="home-button">
-                {action || "Sell your vehicle"}
+              <Link href={href || sellHref} className="home-button">
+                {action || "Plan your celebration"}
                 <ArrowUpRight size={19} />
               </Link>
-              <Link href="/marketplace" className="home-whatsapp-button">
-                Browse listings <ArrowUpRight size={18} />
-              </Link>
+              <a
+                href={
+                  businessContact.whatsappHref +
+                  "?text=" +
+                  encodeURIComponent(
+                    whatsappMessage ??
+                      "Hi Zapiboo, I would like to plan a celebration in Bangalore. Could you help me with availability and details?",
+                  )
+                }
+                target="_blank"
+                rel="noopener noreferrer"
+                className="home-whatsapp-button"
+              >
+                <WhatsAppIcon className="size-[18px]" monochrome />
+                Chat on WhatsApp <ArrowUpRight size={18} />
+              </a>
             </div>
           )}
           <div className="landing-hero-notes">
@@ -61,14 +74,14 @@ export function LandingHero({
             </span>
             <span>
               <Heart size={14} />
-              Your vehicle. Your next chapter.
+              Your occasion. Your memories.
             </span>
           </div>
         </div>
         {image ? (
           <div className="landing-art-wrap">
             <div className="landing-art-card">
-              <span className="home-eyebrow">GOOD THINGS KEEP GOING</span>
+              <span className="home-eyebrow">A LITTLE CELEBRATION MAGIC</span>
               <Image
                 src={image}
                 alt={imageAlt || ""}
@@ -85,9 +98,9 @@ export function LandingHero({
               </div>
             </div>
             <span className="landing-art-sticker">
-              LEARN.
+              PLAN.
               <br />
-              PLAY. DRIVE.
+              CELEBRATE.
             </span>
           </div>
         ) : (

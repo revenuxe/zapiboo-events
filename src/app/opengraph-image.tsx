@@ -1,6 +1,6 @@
 ﻿import { ImageResponse } from "next/og";
 
-export const alt = "Zapiboo - Used vehicle selling services in Bangalore";
+export const alt = "Zapiboo - Celebration and decoration services in Bangalore";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -22,7 +22,7 @@ export default function OpenGraphImage() {
         Zapiboo<span style={{ color: "#0075ce" }}>.</span>
       </div>
       <div style={{ display: "flex", fontSize: 19, marginTop: 22, color: "#52657d" }}>
-        SELL YOUR USED VEHICLE / BANGALORE
+        DECORATIONS & CELEBRATIONS / BANGALORE
       </div>
       <div
         style={{
@@ -35,18 +35,18 @@ export default function OpenGraphImage() {
           letterSpacing: "-4px",
         }}
       >
-        <span>Sell your vehicle.</span>
-        <span style={{ color: "#0075ce" }}>Move forward.</span>
+        <span>Plan your celebration.</span>
+        <span style={{ color: "#0075ce" }}>Make memories.</span>
       </div>
       <div style={{ display: "flex", gap: 13, marginTop: 35, fontSize: 20 }}>
         <span style={{ background: "#ffd365", borderRadius: 18, padding: "15px 24px" }}>
-          Used cars
+          Birthday decorations
         </span>
         <span style={{ background: "#ffe7ed", borderRadius: 18, padding: "15px 24px" }}>
-          Bikes & scooters
+          Anniversaries
         </span>
         <span style={{ background: "#fff", borderRadius: 18, padding: "15px 24px" }}>
-          Vehicle selling
+          Celebrations
         </span>
       </div>
       <div
@@ -66,7 +66,7 @@ export default function OpenGraphImage() {
           transform: "rotate(12deg)",
         }}
       >
-        DRIVE.
+        PARTY.
       </div>
       <div
         style={{

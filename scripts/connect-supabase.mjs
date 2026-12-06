@@ -42,7 +42,7 @@ function runJson(command) {
   if (result.status !== 0) {
     // Do not echo CLI output: API-key commands can include privileged keys.
     throw new Error(
-      "Supabase CLI access failed. Run npm run supabase:login, then retry. Confirm this account can access Zapiboo Kids.",
+      "Supabase CLI access failed. Run npm run supabase:login, then retry. Confirm this account can access Zapiboo Events.",
     );
   }
   try {
@@ -57,7 +57,7 @@ try {
     const result = spawnSync(cli, ["login"], { stdio: "inherit", windowsHide: true });
     process.exit(result.status ?? 1);
   }
-  const name = option("--project-name") ?? "Zapiboo Kids";
+  const name = option("--project-name") ?? "Zapiboo Events";
   const projects = runJson(["projects", "list"]);
   const matches = projects.filter((project) =>
     option("--project-ref")
