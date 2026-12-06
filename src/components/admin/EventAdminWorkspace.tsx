@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import useSWR from "swr";
+import useSWR, { useSWRConfig } from "swr";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
@@ -71,6 +71,7 @@ const labels: Record<View, { title: string; description: string }> = {
 
 export function EventAdminWorkspace() {
   const router = useRouter();
+  const { mutate: refreshAdminData } = useSWRConfig();
   const [view, setView] = useState<View>("enquiries");
   const [search, setSearch] = useState("");
   const [debouncedSearch, setDebouncedSearch] = useState("");
@@ -124,7 +125,9 @@ export function EventAdminWorkspace() {
   } = useSWR<EventEnquiryPage | CustomerPage>(key, eventAdminFetch, {
     refreshInterval: 15000,
     revalidateOnFocus: true,
-    keepPreviousData: true,
+    // Customer summaries and enquiries have different shapes. Reusing the
+    // previous tab's rows can crash the dashboard while its request is pending.
+    keepPreviousData: false,
   });
   const enquiries = (data as EventEnquiryPage)?.rows ?? [];
   const customers = (data as CustomerPage)?.rows ?? [];
@@ -147,8 +150,13 @@ export function EventAdminWorkspace() {
     setTo("");
   };
   const refreshed = () => {
-    void refreshOverview();
-    void refreshRows();
+    // A change also affects cached inbox filters, calendar and customer totals.
+    // Clear inactive views so switching tabs cannot bring back a deleted lead.
+    void refreshAdminData(
+      (key) => typeof key === "string" && key.startsWith("/api/admin/enquiries?"),
+      undefined,
+      { revalidate: true },
+    );
   };
   const signOut = async () => {
     setSigningOut(true);

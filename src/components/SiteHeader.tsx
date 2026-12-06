@@ -60,6 +60,7 @@ export function SiteHeader() {
             <Link
               key={link.to}
               href={link.to}
+              prefetch={true}
               aria-current={active(link.to) ? "page" : undefined}
               className={active(link.to) ? "is-active" : ""}
             >

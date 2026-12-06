@@ -1,9 +1,10 @@
 import { z } from "zod";
+import { createClient } from "@supabase/supabase-js";
 import { celebrationPages } from "@/lib/celebration-pages";
 import { isSpamLead } from "@/lib/spam-filter";
 import { servicesPaused } from "@/lib/launch-status";
 import { getSupabaseConfig } from "@/integrations/supabase/config";
-import { createSupabaseServerClient } from "@/integrations/supabase/server";
+import type { Database } from "@/integrations/supabase/types";
 import { isEventDate } from "@/lib/event-enquiries";
 
 const optionalText = (max: number) => z.string().trim().max(max).optional().default("");
@@ -72,13 +73,21 @@ export async function POST(request: Request) {
   const service = celebrationPages.find((item) => item.id === data.serviceId);
   if (!service) return Response.json({ error: "Please choose a celebration." }, { status: 400 });
   if (data.website) return Response.json({ ok: true });
-  if (!getSupabaseConfig())
+  const config = getSupabaseConfig();
+  if (!config)
     return Response.json(
       { error: "We couldn’t send your enquiry. Please try again or chat with us on WhatsApp." },
       { status: 503 },
     );
   try {
-    const supabase = await createSupabaseServerClient();
+    // Enquiries are public. An expired sign-in cookie must not prevent a guest
+    // submission or add a session refresh round trip before saving it.
+    const supabase = createClient<Database>(config.url, config.key, {
+      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+      global: {
+        fetch: (input, init) => fetch(input, { ...init, signal: AbortSignal.timeout(15_000) }),
+      },
+    });
     const { data: receipt, error } = await supabase.rpc("submit_event_enquiry", {
       p_id: data.requestId ?? crypto.randomUUID(),
       p_payload: {
@@ -102,7 +111,11 @@ export async function POST(request: Request) {
         }),
       },
     });
-    if (error) throw error;
+    if (error) {
+      // Log the database code, never the customer's enquiry or contact details.
+      console.error("Enquiry storage failed", { code: error.code });
+      throw error;
+    }
     return Response.json({ ok: true, ...(receipt as object) }, { status: 201 });
   } catch {
     return Response.json(

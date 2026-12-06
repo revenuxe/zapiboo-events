@@ -45,7 +45,7 @@ export default async function AreaPage({ params }: Props) {
         eyebrow="IN YOUR NEIGHBOURHOOD"
         title={
           <>
-            Celebration services in <span>{area.name}.</span>
+            Celebration services <span>in {area.name}.</span>
           </>
         }
         description={content.intro}

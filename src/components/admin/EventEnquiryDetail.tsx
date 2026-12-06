@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import useSWR from "swr";
 import Link from "next/link";
 import {
@@ -13,6 +13,7 @@ import {
   Phone,
   RotateCcw,
   Save,
+  Trash2,
 } from "lucide-react";
 import {
   Dialog,
@@ -68,7 +69,9 @@ export function EventEnquiryDetail({
   const [saveError, setSaveError] = useState("");
   const [saved, setSaved] = useState(false);
   const [archiveConfirm, setArchiveConfirm] = useState(false);
+  const [deleteConfirm, setDeleteConfirm] = useState(false);
   const [conflict, setConflict] = useState(false);
+  const mutation = useRef(false);
   useEffect(() => {
     if (!record) return;
     setStatus(record.status);
@@ -79,10 +82,12 @@ export function EventEnquiryDetail({
     setSaveError("");
     setConflict(false);
     setArchiveConfirm(false);
+    setDeleteConfirm(false);
     setSaved(false);
   }, [record]);
   const save = async (archive?: boolean) => {
-    if (!record || saving) return;
+    if (!record || mutation.current) return;
+    mutation.current = true;
     setSaving(true);
     setSaveError("");
     setSaved(false);
@@ -116,6 +121,35 @@ export function EventEnquiryDetail({
     } catch (error) {
       setSaveError(error instanceof Error ? error.message : "Could not save changes.");
     } finally {
+      mutation.current = false;
+      setSaving(false);
+    }
+  };
+  const deleteEnquiry = async () => {
+    if (!record || !deleteConfirm || mutation.current) return;
+    mutation.current = true;
+    setSaving(true);
+    setSaveError("");
+    setSaved(false);
+    setConflict(false);
+    try {
+      const response = await fetch("/api/admin/enquiries/" + record.id, {
+        method: "DELETE",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ version: record.version }),
+      });
+      const result = await response.json();
+      if (!response.ok) {
+        setConflict(response.status === 409);
+        throw new Error(result.error || "Could not delete this enquiry.");
+      }
+      await mutate(undefined, { revalidate: false });
+      onClose();
+      onSaved();
+    } catch (error) {
+      setSaveError(error instanceof Error ? error.message : "Could not delete this enquiry.");
+    } finally {
+      mutation.current = false;
       setSaving(false);
     }
   };
@@ -303,7 +337,7 @@ export function EventEnquiryDetail({
                   <small>Only administrators can view these notes.</small>
                 </label>
               </div>
-              {saveError && (
+              {saveError && !deleteConfirm && (
                 <p role="alert" className="event-error">
                   {saveError}
                   {conflict && (
@@ -379,12 +413,50 @@ export function EventEnquiryDetail({
                   <button onClick={() => save(true)} disabled={saving}>
                     Yes, archive
                   </button>
-                  <button onClick={() => setArchiveConfirm(false)}>Keep enquiry</button>
+                  <button onClick={() => setArchiveConfirm(false)} disabled={saving}>Keep enquiry</button>
                 </>
               ) : (
-                <button onClick={() => setArchiveConfirm(true)}>
+                <button onClick={() => {
+                  setArchiveConfirm(true);
+                  setDeleteConfirm(false);
+                }} disabled={saving}>
                   <Archive size={15} />
                   Archive enquiry
+                </button>
+              )}
+            </div>
+            <div className="event-delete-row">
+              {deleteConfirm ? (
+                <div role="group" aria-label="Delete enquiry confirmation">
+                  <p>
+                    Permanently delete <strong>{record.reference}</strong> for {record.name}?
+                    This removes the enquiry and its timeline and cannot be undone.
+                  </p>
+                  {saveError && (
+                    <p className="event-error" role="alert">
+                      {saveError}
+                      {conflict && <button onClick={() => mutate()} disabled={saving}>Reload latest details</button>}
+                    </p>
+                  )}
+                  <div>
+                    <button className="event-delete-button" onClick={deleteEnquiry} disabled={saving || conflict}>
+                      {saving ? <Loader2 size={15} className="animate-spin" /> : <Trash2 size={15} />}
+                      Yes, permanently delete
+                    </button>
+                    <button onClick={() => {
+                      setDeleteConfirm(false);
+                      setSaveError("");
+                    }} disabled={saving}>Cancel delete</button>
+                  </div>
+                </div>
+              ) : (
+                <button className="event-delete-button" onClick={() => {
+                  setDeleteConfirm(true);
+                  setArchiveConfirm(false);
+                  setSaveError("");
+                  setConflict(false);
+                }} disabled={saving}>
+                  <Trash2 size={15} />Delete enquiry
                 </button>
               )}
             </div>

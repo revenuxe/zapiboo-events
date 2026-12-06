@@ -162,9 +162,17 @@ export function EnquiryForm() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...payload, requestId: submission.current.id }),
+        signal: AbortSignal.timeout(20_000),
       });
       const result = await response.json();
-      if (!response.ok || !result.ok) throw new Error("Enquiry failed");
+      if (!response.ok || !result.ok) {
+        setError(
+          response.status === 400 && typeof result.error === "string"
+            ? result.error
+            : "We couldn’t send your enquiry. Your details are still here—please try again, or chat with us on WhatsApp.",
+        );
+        return;
+      }
       setReference(result.reference || "");
       setSuccess(true);
     } catch {

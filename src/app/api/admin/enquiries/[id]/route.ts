@@ -2,7 +2,39 @@ import { z } from "zod";
 import { adminApiSession } from "@/lib/admin-api";
 import { eventStatuses, isEventDate } from "@/lib/event-enquiries";
 const uuid = z.string().uuid();
+const deleteSchema = z.object({ version: z.number().int().positive() }).strict();
 type Context = { params: Promise<{ id: string }> };
+
+export async function DELETE(request: Request, { params }: Context) {
+  const session = await adminApiSession();
+  if (session.response) return session.response;
+  const { id } = await params;
+  if (!uuid.safeParse(id).success)
+    return Response.json({ error: "Invalid enquiry." }, { status: 400 });
+  let input;
+  try {
+    input = deleteSchema.safeParse(await request.json());
+  } catch {
+    return Response.json({ error: "Invalid deletion request." }, { status: 400 });
+  }
+  if (!input.success)
+    return Response.json({ error: "Reload this enquiry before deleting it." }, { status: 400 });
+  const { data: deleted, error } = await session.supabase
+    .from("event_enquiries")
+    .delete()
+    .eq("id", id)
+    .eq("version", input.data.version)
+    .select("id")
+    .maybeSingle();
+  if (error)
+    return Response.json({ error: "Could not delete this enquiry. Please retry." }, { status: 503 });
+  if (!deleted)
+    return Response.json(
+      { error: "This enquiry changed or was deleted in another session. Reload its latest details before deleting." },
+      { status: 409 },
+    );
+  return Response.json({ ok: true });
+}
 const schema = z
   .object({
     version: z.number().int().positive(),

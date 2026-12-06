@@ -25,7 +25,7 @@ test("website enquiries arrive in the event-only administrator workspace", async
     ],
   ]) {
     await page.goto(path);
-    await page.locator(".home-hero-actions .home-button").click();
+    await page.locator(".home-hero-actions .home-button:visible").click();
     await expect(page.locator("#enquiry-name")).toBeFocused();
     await page.locator("#enquiry-name").fill("Event QA Customer");
     await page.locator("#enquiry-phone").fill("+91 90000 00001");
@@ -55,6 +55,9 @@ test("website enquiries arrive in the event-only administrator workspace", async
   expect(repeated.status()).toBe(201);
   expect((await repeated.json()).reference).toBe(receipts[3].reference);
   expect((await request.get("/api/admin/enquiries")).status()).toBe(401);
+  expect((await request.delete("/api/admin/enquiries/" + receipts[0].id, {
+    data: { version: 1 },
+  })).status()).toBe(401);
   expect(
     (
       await request.patch("/api/admin/enquiries/" + receipts[3].id, {
@@ -64,19 +67,23 @@ test("website enquiries arrive in the event-only administrator workspace", async
   ).toBe(401);
   const normalContext = await browser.newContext();
   const normal = await normalContext.newPage();
-  await normal.goto("/auth");
-  await normal.locator("#si-email").fill(process.env.EVENT_CUSTOMER_EMAIL!);
-  await normal.locator("#si-pw").fill(process.env.EVENT_CUSTOMER_PASSWORD!);
+  // Public customer sign-in has been retired. Non-admin accounts must also
+  // be rejected by the remaining administrator sign-in screen.
+  await normal.goto("/admin/login");
+  await normal.locator("#email").fill(process.env.EVENT_CUSTOMER_EMAIL!);
+  await normal.locator("#password").fill(process.env.EVENT_CUSTOMER_PASSWORD!);
   await normal
     .locator("form")
-    .filter({ has: normal.locator("#si-email") })
+    .filter({ has: normal.locator("#email") })
     .getByRole("button", { name: "Sign in", exact: true })
     .click();
-  await normal.waitForURL("**/account");
-  expect((await normal.request.get("/api/admin/enquiries")).status()).toBe(403);
+  await expect(normal.getByText("This account doesn't have admin access.")).toBeVisible();
+  expect((await normal.request.get("/api/admin/enquiries")).status()).toBe(401);
   await normalContext.close();
   const adminContext = await browser.newContext({ viewport: { width: 1440, height: 1000 } });
   const admin = await adminContext.newPage();
+  const pageErrors: string[] = [];
+  admin.on("pageerror", (error) => pageErrors.push(error.message));
   await admin.goto("/admin/login");
   await admin.locator("#email").fill(process.env.EVENT_ADMIN_EMAIL!);
   await admin.locator("#password").fill(process.env.EVENT_ADMIN_PASSWORD!);
@@ -124,6 +131,7 @@ test("website enquiries arrive in the event-only administrator workspace", async
   await expect(admin.locator(".event-enquiry-row")).toHaveCount(1);
   await admin.getByRole("button", { name: "View enquiry " + target.reference }).click();
   await admin.getByRole("dialog").getByRole("button", { name: "Restore enquiry" }).click();
+  await expect(admin.getByRole("dialog")).not.toBeVisible();
   await admin
     .getByRole("navigation", { name: "Event administration" })
     .getByRole("button", { name: "Event calendar" })
@@ -160,5 +168,42 @@ test("website enquiries arrive in the event-only administrator workspace", async
   await admin
     .getByRole("dialog")
     .screenshot({ path: ".validation/event-enquiry-detail-mobile.png", timeout: 15000 });
+  await admin.keyboard.press("Escape");
+  const deleting = receipts[0];
+  const endpoint = "/api/admin/enquiries/" + deleting.id;
+  const original = await (await admin.request.get(endpoint)).json();
+  expect((await admin.request.delete(endpoint, { data: {} })).status()).toBe(400);
+  expect((await admin.request.delete(endpoint, {
+    data: { version: original.enquiry.version + 1 },
+  })).status()).toBe(409);
+  expect((await admin.request.get(endpoint)).status()).toBe(200);
+  await admin.getByRole("button", { name: "View enquiry " + deleting.reference }).click();
+  const deletingDialog = admin.getByRole("dialog");
+  await deletingDialog.getByRole("button", { name: "Delete enquiry", exact: true }).click();
+  await expect(deletingDialog.getByRole("group", { name: "Delete enquiry confirmation" })).toContainText("cannot be undone");
+  await deletingDialog.getByRole("button", { name: "Cancel delete" }).click();
+  expect((await admin.request.get(endpoint)).status()).toBe(200);
+  await deletingDialog.getByRole("button", { name: "Delete enquiry", exact: true }).click();
+  // A failed delete keeps the record and confirmation available for a retry.
+  await admin.route("**" + endpoint, async (route) => {
+    if (route.request().method() === "DELETE")
+      await route.fulfill({ status: 503, json: { error: "Could not delete this enquiry. Please retry." } });
+    else await route.continue();
+  });
+  await deletingDialog.getByRole("button", { name: "Yes, permanently delete" }).click();
+  await expect(deletingDialog.getByRole("alert")).toContainText("Could not delete");
+  expect((await admin.request.get(endpoint)).status()).toBe(200);
+  await admin.unroute("**" + endpoint);
+  await deletingDialog.screenshot({ path: ".validation/event-delete-confirmation-mobile.png" });
+  const deletion = admin.waitForResponse((response) => response.url().endsWith(endpoint) && response.request().method() === "DELETE");
+  await deletingDialog.getByRole("button", { name: "Yes, permanently delete" }).click();
+  expect((await deletion).status()).toBe(200);
+  await expect(deletingDialog).not.toBeVisible();
+  await expect(admin.locator(".event-enquiry-row")).toHaveCount(3);
+  expect((await admin.request.get(endpoint)).status()).toBe(404);
+  expect((await admin.request.delete(endpoint, {
+    data: { version: original.enquiry.version },
+  })).status()).toBe(409);
+  expect(pageErrors).toEqual([]);
   await adminContext.close();
 });

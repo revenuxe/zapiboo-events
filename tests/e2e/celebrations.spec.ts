@@ -102,7 +102,7 @@ test("home preserves section structure and links to celebration services", async
 
 test("specialty enquiry keeps the selected celebration in the form", async ({ page }) => {
   await page.goto("/bangalore/balloon-decoration");
-  await page.locator(".home-hero-actions .home-button").click();
+  await page.locator(".home-hero-actions .home-button:visible").click();
   await expect(page).toHaveURL(/\/bangalore\/balloon-decoration#enquiry$/);
   const form = page.getByRole("form", { name: "Celebration enquiry" });
   await expect(form).toBeVisible();
@@ -212,7 +212,7 @@ test("one modern enquiry form is available on every kind of public page", async 
     await page.goto(route);
     await expect(page.locator("#enquiry")).toHaveCount(1);
     await expect(page.getByRole("form", { name: "Celebration enquiry" })).toHaveCount(1);
-    await expect(page.locator("#enquiry-name")).toBeAttached();
+    await expect(page.locator("#enquiry-name")).toHaveCount(1);
   }
   await page.setViewportSize({ width: 390, height: 900 });
   await page.goto("/");
@@ -288,6 +288,7 @@ test("enquiry submission keeps details on failure and confirms success without a
   fail = false;
   await page.getByRole("button", { name: "Send my enquiry" }).click();
   await expect(page.locator(".enquiry-success")).toContainText("ENQUIRY RECEIVED");
+  expect(payloads[1].requestId).toBe(payloads[0].requestId);
   await page.getByRole("button", { name: "Plan another celebration" }).click();
   await expect(page.locator("#enquiry-name")).toBeFocused();
 });

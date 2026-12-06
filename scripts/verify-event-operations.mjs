@@ -180,8 +180,8 @@ try {
     .from("event_enquiries")
     .select("id,status,internal_notes")
     .eq("email", fixtureEmail);
-  if (result.error || result.data.length !== 4)
-    throw Error("Expected exactly four distinct website enquiries after retry verification.");
+  if (result.error || result.data.length !== 3)
+    throw Error("Expected three website enquiries after retry and permanent deletion verification.");
   const confirmed = result.data.find((row) => row.status === "confirmed");
   if (!confirmed || !confirmed.internal_notes.includes("QA verified"))
     throw Error("The event planning update was not persisted.");
@@ -199,8 +199,18 @@ try {
     .single();
   if (unchanged.error || unchanged.data.status !== "confirmed")
     throw Error("A customer modified an admin-only record.");
+  const deleteDenied = await normal
+    .from("event_enquiries")
+    .delete()
+    .eq("id", confirmed.id)
+    .select("id");
+  if (deleteDenied.error || deleteDenied.data.length)
+    throw Error("Customer deletion isolation could not be verified.");
+  const retained = await service.from("event_enquiries").select("id").eq("id", confirmed.id).single();
+  if (retained.error || !retained.data)
+    throw Error("A customer deleted an admin-only record.");
   console.log(
-    "Verified: four public forms → persisted inbox, retry deduplication, admin updates, timeline, guest customers, calendar, archive/restore and access isolation.",
+    "Verified: four public forms → persisted inbox, retry deduplication, admin updates, timeline, guest customers, calendar, archive/restore, confirmed deletion, stale-delete protection and access isolation.",
   );
 } catch (error) {
   console.error(error instanceof Error ? error.message : "Event verification failed.");
