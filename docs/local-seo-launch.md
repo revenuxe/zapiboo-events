@@ -4,7 +4,7 @@ The site's business details come from `src/lib/seo.ts`:
 
 - Name: Zapiboo
 - Address: 575, 8th Main Rd, HBR Layout 5th Block, HRBR Layout, Nagavara, Bengaluru, Karnataka 560043
-- Phone: +91 98862 85028
+- Phone: +91 9886579923
 - Preferred domain: https://www.zapiboo.com
 
 The address and click-to-call phone appear in the site footer and contact page. One LocalBusiness identity is shared across pages; individual neighbourhoods are service areas, not additional branches. Structured data deliberately omits unverified coordinates, hours, prices, ratings and reviews. The map link searches the supplied address; replace it with the verified Business Profile map link once available.

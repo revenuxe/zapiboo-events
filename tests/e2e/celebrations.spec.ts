@@ -175,7 +175,7 @@ test("location pages show working images and preserve the neighbourhood through 
     .toBeGreaterThan(0);
   await expect(
     page.locator(".landing-hero").getByRole("link", { name: "Chat on WhatsApp" }),
-  ).toHaveAttribute("href", /919886285028.*Indiranagar/);
+  ).toHaveAttribute("href", /919886579923.*Indiranagar/);
   await expect(page.locator(".area-service-card")).toHaveCount(10);
   for (const card of await page.locator(".area-service-card").all())
     await card.scrollIntoViewIfNeeded();

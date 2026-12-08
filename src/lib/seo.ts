@@ -4,9 +4,9 @@ export const siteUrl = "https://www.zapiboo.com";
 
 export const businessContact = {
   name: "Zapiboo",
-  telephone: "+919886285028",
-  displayPhone: "+91 98862 85028",
-  phoneHref: "tel:+919886285028",
+  telephone: "+919886579923",
+  displayPhone: "+91 9886579923",
+  phoneHref: "tel:+919886579923",
   streetAddress: "575, 8th Main Rd, HBR Layout 5th Block, HRBR Layout, Nagavara",
   addressLocality: "Bengaluru",
   addressRegion: "Karnataka",
@@ -15,7 +15,7 @@ export const businessContact = {
   mapsHref: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("575, 8th Main Rd, HBR Layout 5th Block, HRBR Layout, Nagavara, Bengaluru, Karnataka 560043"),
   email: "zapiboo.com@gmail.com",
   emailHref: "mailto:zapiboo.com@gmail.com",
-  whatsappHref: "https://wa.me/919886285028",
+  whatsappHref: "https://wa.me/919886579923",
 };
 
 export type ServiceArea = {
